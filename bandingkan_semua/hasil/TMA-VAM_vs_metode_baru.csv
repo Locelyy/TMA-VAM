@@ -1,0 +1,7 @@
+dataset,metode_pembanding,soal,optimal_pembanding,akurasi_pembanding_%,gap_pembanding_%,optimal_TMA-VAM,akurasi_TMA-VAM_%,gap_TMA-VAM_%,TMA-VAM_lebih_murah,sama,TMA-VAM_lebih_mahal
+dataset69,VAM Pasangan,69,48,69.6,1.03,55,79.7,1.14,11,50,8
+dataset69,CSVAM,69,55,79.7,0.42,55,79.7,1.14,4,55,10
+dataset96,VAM Pasangan,96,74,77.1,0.74,84,87.5,0.55,14,74,8
+dataset96,CSVAM,96,83,86.5,0.35,84,87.5,0.55,7,80,9
+dataset640,VAM Pasangan,640,566,88.4,0.48,566,88.4,0.52,37,566,37
+dataset640,CSVAM,640,566,88.4,0.14,566,88.4,0.52,3,566,71

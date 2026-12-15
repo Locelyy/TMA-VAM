@@ -34,6 +34,7 @@ CHANGES = {
  'RCWMCAM.c':      [('#include <stdio.h>', '#include <stdio.h>\n#include <limits.h> /* PATCH */')],
 }
 for f in sorted(os.listdir(SRC)):
+    if os.path.isdir(os.path.join(SRC, f)): continue      # csvam/ (Python) tidak dikompilasi
     with open(os.path.join(SRC, f), encoding='latin-1', newline='') as fh: s = fh.read()
     for a, b in CHANGES.get(f, []):
         n = s.count(a)

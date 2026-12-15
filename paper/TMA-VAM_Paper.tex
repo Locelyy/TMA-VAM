@@ -1,0 +1,1359 @@
+% =====================================================================
+% TMA-VAM -- mengikuti struktur dan format paper SAM (Bilqis 2026), tanpa header jurnal
+% Compile: pdfLaTeX (default Overleaf). Tidak butuh gambar eksternal (satu file).
+% =====================================================================
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}                 % Times-like
+\usepackage[a4paper,top=2.3cm,bottom=2.3cm,left=2.0cm,right=2.0cm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,arrows.meta,positioning,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.16}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\urlstyle{same}
+
+% ---------- warna ----------
+\definecolor{esjnavy}{RGB}{31,56,100}
+\definecolor{abstractgray}{RGB}{217,217,217}
+\definecolor{tmaorange}{RGB}{237,125,49}
+\definecolor{plotblue}{RGB}{68,114,196}
+
+% ---------- teks ----------
+\linespread{1.02}
+\setlength{\parindent}{0.6cm}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+
+% ---------- judul bagian ----------
+\titleformat{\section}{\large\bfseries\color{esjnavy}}{\thesection-}{0.4em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{esjnavy}}{\thesubsection-}{0.4em}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thesubsection}{\arabic{section}-\arabic{subsection}}
+
+% ---------- caption ----------
+\captionsetup{font=small,labelfont={bf,color=esjnavy},textfont=bf,labelsep=period,justification=centering}
+\captionsetup[table]{position=top,skip=5pt}
+\captionsetup[figure]{position=bottom,skip=5pt}
+\renewcommand{\arraystretch}{1.12}
+
+% ---------- header / footer ----------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\small\sffamily Page $|$ \thepage}
+\fancypagestyle{firstpage}{%
+  \fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[R]{\small\sffamily Page $|$ \thepage}}
+
+% ---------- makro ----------
+\newcommand{\TMA}{TMA-VAM}
+\newcommand{\citeref}[1]{[#1]}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcommand{\hl}[1]{\textbf{#1}}
+
+\begin{document}
+\thispagestyle{firstpage}
+
+\vspace{0.5cm}
+\begin{center}
+  {\fontsize{19}{23}\selectfont TMA-VAM Method for Finding the Initial Basic\\[2pt]
+  Feasible Solution of Transportation Problem}\\[0.7cm]
+  {\large Kartika Nana Naulita$^{1}$, Safa Mashita$^{1}$, Devina Balqis Aurora$^{1}$, Acquirrell Kriswanto$^{1}$}\\[6pt]
+  {\small\itshape $^{1}$ Department of Informatics, Faculty of Intelligent Electrical and Informatics Technology,\\
+  Institut Teknologi Sepuluh Nopember, Surabaya 60111, Indonesia.}
+\end{center}
+\vspace{0.5cm}
+
+% ---------- abstrak ----------
+\noindent
+\colorbox{abstractgray}{%
+\begin{minipage}[t]{0.585\textwidth}
+\vspace{4pt}
+\small\setlength{\parindent}{0pt}
+\hspace{4pt}\textbf{\sffamily Abstract}\par\vspace{3pt}
+\hspace{4pt}\begin{minipage}{0.96\linewidth}
+\footnotesize\linespread{1.0}\selectfont\raggedright
+The Transportation Problem (TP) aims to minimize the total cost of distributing items from supplies to demands,
+with the Initial Basic Feasible Solution (IBFS) as its critical first step. Existing IBFS methods based on Vogel's
+Approximation Method (VAM) decide with the raw transportation cost and a penalty built from only two cells per line,
+and they always fill the lowest-cost cell of the selected line. This research proposes the TMA-VAM, a one-pass
+heuristic with three components: the Total Opportunity Cost value $T$ of every active cell, recomputed at every
+iteration; a Mean penalty $P=\overline{T}-T_{\min}$ that uses all active cells of a line; and an Alternative-cell score
+$S=T-\mathit{alt}$ that fills first the cell that would be most costly to postpone. Explicit tie-breaking rules make
+every decision deterministic. TMA-VAM was evaluated on 69 balanced datasets and benchmarked against eight established
+methods (LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM Pasangan, and CSVAM) using Accuracy Percentage, Deviation Percentage (Dv),
+Improvement Percentage (IP), the Frequency of Numbers of Optimal Cost Solutions (FNOCS), and the Number of Stepping-Stone
+Iterations. TMA-VAM reached the optimal solution in 55 datasets (79.71\%), the same as CSVAM and above the other seven
+methods, with an average Dv of 1.14\%, and its IBFS needed the fewest stepping-stone iterations (59 in total, 17 of them
+improving) to reach the optimum. Its Dv is higher than that of CSVAM (0.42\%) and VAM Pasangan (1.03\%) because of large
+problems, where TMA-VAM is weaker.
+\end{minipage}\vspace{5pt}
+\end{minipage}}%
+\hspace{0.012\textwidth}%
+\begin{minipage}[t]{0.385\textwidth}
+\small\setlength{\parindent}{0pt}\vspace{2pt}
+\textbf{\sffamily Keywords:}\par\vspace{2pt}
+Transportation Problem;\\
+Initial Basic Feasible Solution;\\
+Optimal Cost;\\
+Vogel's Approximation Method;\\
+Total Opportunity Cost;\\
+Mean Penalty;\\
+Stepping-Stone Method.\par
+\end{minipage}
+
+\vspace{0.6cm}
+
+% =====================================================================
+\section{Introduction}
+The Transportation Problem (TP) is a model in linear programming and operations research that distributes goods from
+a set of supply points to a set of demand points at minimum total cost. TP arises in production planning, scheduling,
+resource allocation, and logistics operations \citeref{1}. Its cost matrix is written in tabular form: rows represent
+supply points, columns represent demand points, and each cell holds the cost of moving one unit of goods from the supply
+point to the demand point.
+
+Solving a TP to optimality generally takes two phases. The first phase generates an Initial Basic Feasible Solution
+(IBFS), an allocation that satisfies every supply and demand constraint but is not necessarily optimal. The second
+phase improves the IBFS iteratively, for example with the stepping-stone method or MODI, until no improvement is
+possible \citeref{2}. The closer the IBFS is to the optimal cost, the fewer improvement iterations are needed, and a
+sufficiently good IBFS may already be optimal so that the second phase is skipped. For this reason a high-quality IBFS
+is one of the main targets of research on TP.
+
+Three classical methods are commonly used for the first phase: the Northwest Corner Method (NWCM), the Least Cost
+Method (LCM), and Vogel's Approximation Method (VAM) \citeref{3,4}. NWCM allocates from the top-left cell without
+looking at costs. LCM always fills the cheapest cell. VAM computes a penalty for every row and column, equal to the
+difference between the second lowest cost (SLC) and the first lowest cost (FLC) of the line, selects the line with the
+largest penalty, and fills its FLC cell. VAM is generally better than NWCM and LCM, but its penalty uses only two cells
+per line, ignores the quantity to be shipped, and leaves ties unspecified.
+
+Many enhancements have been proposed. Kor\"{u}ko\u{g}lu and Balli combined VAM with the Total Opportunity Cost Matrix
+(TOCM) of Kirca and \c{S}atir \citeref{5,6}. Juman and Hoque introduced a polynomial-time heuristic \citeref{7}. Amaliah
+et al.\ proposed TOCM-MT \citeref{8}, BCE \citeref{9}, the Supply Selection Method (SSM) \citeref{10}, and the Supply
+Average Method (SAM) \citeref{11}, which add information about row costs, supply, and tie-breaking. Other studies refined
+VAM with zero-supply handling \citeref{12}, approximation at near-NWCM speed \citeref{13}, a maximum-range rule
+\citeref{14}, and a fractional penalty based on the ratio of the two lowest costs \citeref{15}. Two recent methods developed as course projects choose the cell with a score that adds a row value and a column value: VAM Pasangan \citeref{17}, which scores each line by its penalty, the gap between its mean cost and its FLC, and the gap between its capacity-weighted cost and its FLC, and CSVAM \citeref{18}, which computes the penalty from TOC values and the capacity of the cells.
+
+A gap remains. Most of the earlier methods change how the penalty is computed or how ties are handled, but the cell that is
+finally filled is still the lowest-cost cell of the selected line, and the decision is based on the raw cost $c_{ij}$.
+VAM Pasangan and CSVAM go further and choose the cell by a score that adds a row value and a column value, and CSVAM
+also works on TOC values recomputed at every iteration. Whether a cost of 10 is cheap or expensive depends on the cheapest alternatives in its own row and column. A design that
+compares candidate cells by simulating each of them to the end (rollout) \citeref{16} addresses this, but inside every
+simulation a new choice between candidates can appear, so the simulations nest and the computation becomes hard to
+control. An IBFS method is expected to run once, from start to end, without simulation. The question addressed in this
+paper is: can the decision ``which cell is filled'' be made by one formula that is computed directly yet approximates
+what rollout would have found?
+
+This paper introduces the TMA-VAM (TOCM, Mean-penalty, Alternative-cell VAM). It replaces the raw cost with a TOCM value
+$T$ that is recomputed at every iteration, replaces the two-cell penalty with the mean of all $T$ values of a line minus
+the smallest one, and replaces the FLC rule with a score $S$ that compares a cell with its best alternative. TMA-VAM is
+benchmarked against eight established methods: LCM, VAM \citeref{4}, TOCM-MT \citeref{8}, BCE \citeref{9}, SSM \citeref{10},
+SAM \citeref{11}, VAM Pasangan \citeref{17}, and CSVAM \citeref{18}. TMA-VAM is evaluated on 69 balanced datasets compiled
+from journals, from the authors' own problems, and from synthetic and industrial data. Performance is measured with five
+complementary metrics: Accuracy Percentage (AP), Deviation Percentage (Dv), Improvement Percentage (IP), Frequency of the
+Number of Optimal Cost Solutions (FNOCS), and the Number of Stepping-Stone Iterations (NI) needed to reach the optimum from
+the IBFS. The rest of the paper is organized as follows: Section 2 explains the method, its flowchart, step-by-step
+procedure, and a worked example; Section 3 reports the experiments; Section 4 concludes.
+
+% =====================================================================
+\section{Method Details}
+The Transportation Problem (TP) is illustrated in Table~\ref{tab:illu}. The rows represent $m$ supplies ($S_i$) and the
+columns represent $n$ demands ($D_j$). Each cell contains the transportation cost ($c_{ij}$) and the number of items
+($x_{ij}$) shipped from each supply to each demand. The objective is to find the $x_{ij}$ that minimize the total cost
+of TP, as stated in Equation~1:
+\begin{equation}
+\min Z=\sum_{i=1}^{m}\sum_{j=1}^{n}c_{ij}x_{ij}
+\end{equation}
+\vspace{-6pt}
+subject to
+\[
+\sum_{j=1}^{n}x_{ij}=S_i\ \ (i=1,\dots,m),\qquad
+\sum_{i=1}^{m}x_{ij}=D_j\ \ (j=1,\dots,n),\qquad x_{ij}\ge 0\ \text{for all } i,j,
+\]
+where $S_i$ is the supply $i$, $D_j$ is the demand $j$, $m$ is the number of supplies, $n$ is the number of demands,
+$c_{ij}$ is the cost per item from $S_i$ to $D_j$, and $x_{ij}$ is the number of items allocated from $S_i$ to $D_j$.
+If $\sum S_i\neq\sum D_j$, a dummy row or column with cost 0 is added so that the problem is balanced.
+
+\begin{table}[H]
+\caption{Illustration of the transportation problem}\label{tab:illu}
+\centering\small
+\begin{tabular}{lcccc|c}
+\toprule
+ & Demand 1 & Demand 2 & \dots & Demand $n$ & Supply\\
+\midrule
+Supply 1 & $c_{11}$ [$x_{11}$] & $c_{12}$ [$x_{12}$] & \dots & $c_{1n}$ [$x_{1n}$] & $S_1$\\
+Supply 2 & $c_{21}$ [$x_{21}$] & $c_{22}$ [$x_{22}$] & \dots & $c_{2n}$ [$x_{2n}$] & $S_2$\\
+\vdots & \vdots & \vdots & & \vdots & \vdots\\
+Supply $m$ & $c_{m1}$ [$x_{m1}$] & $c_{m2}$ [$x_{m2}$] & \dots & $c_{mn}$ [$x_{mn}$] & $S_m$\\
+\midrule
+Demand & $D_1$ & $D_2$ & \dots & $D_n$ & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The following section explains the proposed approach, the TMA-VAM, to solve the IBFS of TP. VAM and its derivatives decide
+with the raw transportation cost and fill the cheapest cell of the selected line, whereas TMA-VAM decides with the $T$ value,
+which measures how wasteful a cell is compared with the cheapest cells of its own row and column. If the row FLC is 2 and
+the column FLC is 5, a cell of cost 10 is wasteful by $(10-2)+(10-5)=13$, and this number is the $T$ value. The
+contributions of TMA-VAM compared with VAM are listed in Table~\ref{tab:rules}, and the flowchart of TMA-VAM is presented
+in Figure~\ref{fig:flow}.
+
+The three formulas of TMA-VAM follow from one idea: measure the loss of not using the best option. The $T$ value measures
+the loss of using a cell instead of the cheapest cell of its row plus the loss of using it instead of the cheapest cell of
+its column \citeref{5}. For a line with $r$ active cells, suppose we do not know which cell will still be available when
+the line is processed, so every cell is equally likely (probability $1/r$). If the cell with the smallest $T$ is the one
+that gets exhausted, the expected loss is the mean of $(T-T_{\min})$, that is $P=\overline{T}-T_{\min}$. This penalty is
+large when the line has only expensive reserves and small when other cells are almost as good, so the line that is most
+urgent is processed first. Consider two rows with $T$ values $(0,2,3,4)$ and $(0,2,30,40)$. VAM gives both a penalty of 2
+because it only sees the first two cells, whereas the mean penalty is 2.25 and 18.00, so the second row, whose reserves are
+very expensive, is served first. Once a line is selected, the question is which of its cells to fill now. Filling a cell
+with value $T$ now costs $T$, and postponing it means using its alternative cell, the cheapest cell in the crossing line,
+which costs $\mathit{alt}$. The loss of postponing is $\mathit{alt}-T$, so the cell that loses most when postponed is
+filled first, which is the cell with the smallest $S=T-\mathit{alt}$. This is the idea of candidate B in HR-FVAM, but
+computed directly from $T$ values and without rollout. Because FLC values change when a row or column is crossed out, $T$
+is recomputed from the active lines at every iteration.
+
+% ---------- Tabel 2 ----------
+\begin{table}[H]
+\caption{Comparison of rules between VAM and the TMA-VAM}\label{tab:rules}
+\centering\footnotesize
+\begin{tabular}{@{}p{2.9cm}p{6.6cm}p{7.4cm}@{}}
+\toprule
+ & \centering\textbf{VAM} & \centering\arraybackslash\textbf{TMA-VAM}\\
+\midrule
+Basis of decision & Transportation cost $c_{ij}$. & $T$ value, recomputed at every iteration from the active lines.\\
+Information used by the penalty & Two cells per line (SLC and FLC). & All active cells of the line.\\
+Penalty $P$ & SLC $-$ FLC. & $\overline{T}-T_{\min}$ (mean of $T$ minus smallest $T$).\\
+Cell to fill in the selected line & FLC cell, the cheapest cell. & Cell with the smallest score $S=T-\mathit{alt}$.\\
+Tie in $P$ & Not specified (arbitrary). & Largest allocation at the $T_{\min}$ cell, then row first, then smallest index.\\
+Tie in $S$ & Not applicable. & Smaller $T$, then larger allocation, then smallest index.\\
+Dummy cells & Cost 0 takes part in FLC and SLC. & FLC is taken from real cells only; dummy $T=0$; a dummy cell is never used as an alternative.\\
+\midrule
+Same as VAM & \multicolumn{2}{p{14.2cm}}{Select the line with the largest penalty, allocate $\min(\text{supply},\text{demand})$, cross out exhausted lines, repeat until everything is allocated.}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---------- Flowchart ----------
+\begin{figure}[H]
+\centering
+\resizebox{0.86\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=0.55cm and 1.2cm,
+  every node/.style={font=\scriptsize},
+  proc/.style={rectangle,draw,minimum width=4.6cm,minimum height=0.8cm,align=center,text width=4.5cm,inner sep=2pt,fill=white},
+  diff/.style={rectangle,draw,minimum width=4.6cm,minimum height=0.8cm,align=center,text width=4.5cm,inner sep=2pt,fill=yellow!35},
+  dec/.style={diamond,aspect=2.6,draw,align=center,inner sep=1pt,text width=2.6cm,fill=white},
+  term/.style={ellipse,draw,minimum width=1.4cm,minimum height=0.7cm,align=center,fill=white},
+  io/.style={rectangle,draw,minimum width=4.6cm,minimum height=0.8cm,align=center,text width=4.5cm,fill=white},
+  arr/.style={-{Stealth[length=2mm]},thick}]
+\node[term] (start) {Start};
+\node[io,below=of start] (inp) {Input: costs $c_{ij}$, supplies $s_i$, demands $d_j$};
+\node[dec,below=of inp] (bal) {$\sum s_i=\sum d_j$?};
+\node[proc,right=of bal] (dum) {Step 0: add dummy row/column with cost 0};
+\node[diff,below=0.7cm of bal] (s1) {Step 1: compute $T_{ij}=(c_{ij}-F^{row}_i)+(c_{ij}-F^{col}_j)$ for all active cells (dummy: $T=0$)};
+\node[diff,below=of s1] (s2) {Step 2: compute $P=\overline{T}-T_{\min}$ for every active line (one cell left: $P=T$)};
+\node[dec,below=of s2] (tie1) {Several lines with the largest $P$?};
+\node[diff,right=of tie1] (t3) {Step 3: largest allocation at $T_{\min}$ cell; then row first; then smallest index};
+\node[diff,below=0.7cm of tie1] (s3) {Step 3: select the line with the largest $P$};
+\node[diff,below=of s3] (s4) {Step 4: for each cell of the line, $\mathit{alt}$ = smallest $T$ of the crossing line (real cells only; none: $\mathit{alt}=T$); $S=T-\mathit{alt}$};
+\node[dec,below=of s4] (tie2) {Several cells with the smallest $S$?};
+\node[diff,right=of tie2] (t5) {Step 5: smaller $T$; then larger allocation; then smallest index};
+\node[diff,below=0.7cm of tie2] (s5) {Step 5: select the cell with the smallest $S$};
+\node[proc,below=of s5] (s6) {Step 6: $x_{ij}=\min(s_i,d_j)$; update supply/demand; cross out exhausted line(s)};
+\node[dec,below=of s6] (left) {Supply or demand left?};
+\node[proc,below=0.7cm of left] (s7) {Step 7: $Z=\sum c_{ij}x_{ij}$};
+\node[term,below=of s7] (fin) {Finish};
+
+\draw[arr] (start)--(inp);
+\draw[arr] (inp)--(bal);
+\draw[arr] (bal.east)--node[above]{No}(dum.west);
+\draw[arr] (dum.south)--++(0,-0.9)-|(s1.east);
+\draw[arr] (bal.south)--node[right]{Yes}(s1.north);
+\draw[arr] (s1)--(s2);
+\draw[arr] (s2)--(tie1);
+\draw[arr] (tie1.east)--node[above]{Yes}(t3.west);
+\draw[arr] (t3.south)--++(0,-0.9)-|(s3.east);
+\draw[arr] (tie1.south)--node[right]{No}(s3.north);
+\draw[arr] (s3)--(s4);
+\draw[arr] (s4)--(tie2);
+\draw[arr] (tie2.east)--node[above]{Yes}(t5.west);
+\draw[arr] (t5.south)--++(0,-0.9)-|(s5.east);
+\draw[arr] (tie2.south)--node[right]{No}(s5.north);
+\draw[arr] (s5)--(s6);
+\draw[arr] (s6)--(left);
+\draw[arr] (left.south)--node[right]{No}(s7.north);
+\draw[arr] (left.west)--node[above]{Yes}++(-3.4,0)|-(s1.west);
+\draw[arr] (s7)--(fin);
+\end{tikzpicture}}
+\caption{Flowchart of the TMA-VAM. Yellow = steps that differ from VAM; white = same as VAM.}\label{fig:flow}
+\end{figure}
+
+\noindent The step-by-step of TMA-VAM is shown as:
+
+\begin{description}[leftmargin=0pt,labelindent=0.6cm,itemsep=2pt,parsep=0pt,font=\normalfont]
+\item[Step 0:] Create the TP matrix of size $m\times n$ with costs, supplies, and demands as in Table~\ref{tab:illu}. If
+the total supply differs from the total demand, add a dummy row or column with cost 0 that carries the difference. Let
+$R$ and $K$ be the sets of active rows and columns, that is, those with supply or demand still unallocated.
+\item[Step 1:] Calculate the $T$ value of every active cell. For each active row $i$ and active column $j$, find the
+First Lowest Cost (FLC) among real (non-dummy) active cells, $F^{row}_i=\min_{l\in K}c_{il}$ and
+$F^{col}_j=\min_{k\in R}c_{kj}$, then
+\begin{equation}
+T_{ij}=\bigl(c_{ij}-F^{row}_i\bigr)+\bigl(c_{ij}-F^{col}_j\bigr).
+\end{equation}
+A cell with $T_{ij}=0$ is the cheapest cell of both its row and its column. The $T$ value of a dummy cell is 0.
+\item[Step 2:] Calculate the penalty of every active line (row or column). For a line with $r$ active cells (dummy cells
+included),
+\begin{equation}
+\overline{T}=\frac{T_1+T_2+\cdots+T_r}{r},\qquad P=\overline{T}-T_{\min},
+\end{equation}
+where $T_{\min}$ is the smallest $T$ in the line. If only one cell is left in the line ($r=1$), $P$ equals the $T$ value
+of that cell.
+\item[Step 3:] Select the line with the largest $P$. If several lines have the same largest $P$, select the line whose
+$T_{\min}$ cell has the largest allocation $\min(s_i,d_j)$; if still tied, select a row before a column, and then the
+smallest index.
+\item[Step 4:] Calculate the score of every active cell in the selected line. The alternative $\mathit{alt}_{ij}$ is the
+smallest $T$ among the other active real cells in the line that crosses the selected line at $(i,j)$ (the same column if
+the selected line is a row, the same row if it is a column), without crossed-out lines and dummy cells. If there is no
+alternative, $\mathit{alt}_{ij}=T_{ij}$. Then
+\begin{equation}
+S_{ij}=T_{ij}-\mathit{alt}_{ij}.
+\end{equation}
+\item[Step 5:] Select the cell with the smallest $S$. If several cells tie, select the cell with the smaller $T$; if
+still tied, the larger allocation, and then the smallest index.
+\item[Step 6:] Allocate
+\begin{equation}
+x_{ij}=\min(s_i,d_j),
+\end{equation}
+where $s_i$ and $d_j$ are the remaining supply and demand. Subtract $x_{ij}$ from both and cross out every line whose
+remainder is 0 (both lines when they are exhausted together).
+\item[Step 7:] If some supply or demand remains, return to Step 1, because the FLC values, and therefore all $T$ values,
+may change after a line has been crossed out. Otherwise, calculate the total cost with Equation~1.
+\end{description}
+When a row and a column are exhausted together in Step 6, the result has fewer than $m+n-1$ allocated cells (a degenerate
+solution). Before an optimality test such as MODI is applied, zero allocations are added to complete the basis.
+
+% ---------- Worked example ----------
+\noindent\textbf{Worked example.} This example applies the TMA-VAM to a $3\times4$ TP (Case 1) by following the steps above.
+
+\noindent\textbf{Iteration 1:}\\
+\textit{Step 0.} Create the balanced TP matrix of size $3\times4$ that represents three supplies and four demands. As shown
+in Table~\ref{tab:ex}, the costs from left to right are 2, 10, 20, and 9 in the first row; 6, 16, 18, and 20 in the second
+row; and 8, 5, 6, and 7 in the third row. Supplies 1 to 3 are 15, 10, and 15, and demands 1 to 4 are 10, 5, 10, and 15. The
+total supply and total demand are both 40, so no dummy is needed.
+
+\begin{table}[H]
+\caption{Example of a transportation problem with three supplies and four demands (Case 1)}\label{tab:ex}
+\centering\small
+\begin{tabular}{lcccc|c}
+\toprule
+ & Demand 1 & Demand 2 & Demand 3 & Demand 4 & Supply\\
+\midrule
+Supply 1 & 2 & 10 & 20 & 9 & 15\\
+Supply 2 & 6 & 16 & 18 & 20 & 10\\
+Supply 3 & 8 & 5 & 6 & 7 & 15\\
+\midrule
+Demand & 10 & 5 & 10 & 15 & 40\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textit{Step 1.} The FLC of the rows are $F^{row}=(2,6,5)$ and the FLC of the columns are $F^{col}=(2,5,6,7)$.
+For example, for cell $(S_1,D_2)$: $T_{12}=(10-2)+(10-5)=13$. Applying Equation~2 to all cells gives the $T$ values in
+Table~\ref{tab:t1}.\\
+\textit{Step 2.} For row $S_1$, $\overline{T}=(0+13+32+9)/4=13.50$, $T_{\min}=0$, and $P=13.50$. The mean penalty of
+every line is shown in Table~\ref{tab:t1}.\\
+\textit{Step 3.} The largest penalty is $P=18.00$, in column $D_3$ ($\overline{T}=19.00$, $T_{\min}=1$). Column $D_3$ is
+selected: all its cells are expensive except $(S_3,D_3)$. VAM would see only the two lowest costs of each line and would
+not distinguish this.
+
+\begin{table}[H]
+\caption{$T$ values, mean penalty, and selected line in iteration 1}\label{tab:t1}
+\centering\small
+\begin{tabular}{l cccc c c c}
+\toprule
+$T$ & $D_1$ & $D_2$ & $D_3$ & $D_4$ & $\overline{T}$ & $T_{\min}$ & $P$\\
+\midrule
+$S_1$ & 0 & 13 & 32 & 9 & 13.50 & 0 & 13.50\\
+$S_2$ & 4 & 21 & 24 & 27 & 19.00 & 4 & 15.00\\
+$S_3$ & 9 & 0 & 1 & 2 & 3.00 & 0 & 3.00\\
+\midrule
+$\overline{T}$ & 4.33 & 11.33 & 19.00 & 12.67 & & & \\
+$T_{\min}$ & 0 & 0 & 1 & 2 & & & \\
+$P$ & 4.33 & 11.33 & \textbf{18.00} & 10.67 & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textit{Step 4.} Calculate $S$ for the cells in $D_3$, with the alternative taken from the same row
+(Table~\ref{tab:s1}).
+
+\begin{table}[H]
+\caption{Scores $S=T-\mathit{alt}$ of the cells in column $D_3$ (iteration 1)}\label{tab:s1}
+\centering\small
+\begin{tabular}{lccll}
+\toprule
+Cell & $T$ & $\mathit{alt}$ & (from) & $S$\\
+\midrule
+$(S_1,D_3)$ & 32 & 0 & $(S_1,D_1)$ & 32\\
+$(S_2,D_3)$ & 24 & 4 & $(S_2,D_1)$ & 20\\
+$(S_3,D_3)$ & 1 & 0 & $(S_3,D_2)$ & 1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textit{Step 5.} The smallest score is $S=1$, so cell $(S_3,D_3)$ is selected.\\
+\textit{Step 6.} $x_{33}=\min(15,10)=10$, with cost $10\times6=60$ and $Z=60$. Column $D_3$ is exhausted and crossed out.
+The remaining supply of $S_3$ is 5.\\
+\textit{Step 7.} Supply and demand remain, so return to Step 1.
+
+\medskip
+\noindent\textbf{Iteration 2:}\\
+\textit{Step 1.} Column $D_3$ is crossed out, so only $D_1$, $D_2$, and $D_4$ are active. The FLC values do not change
+(rows $(2,6,5)$, columns $(2,5,7)$), so the $T$ values are the same as in iteration 1 without column $D_3$.\\
+\textit{Step 2--3.} Table~\ref{tab:t2} shows that row $S_2$ has the largest penalty, $P=17.33-4=13.33$, and is selected.
+
+\begin{table}[H]
+\caption{$T$ values, mean penalty, and selected line in iteration 2}\label{tab:t2}
+\centering\small
+\begin{tabular}{l ccc c c c}
+\toprule
+$T$ & $D_1$ & $D_2$ & $D_4$ & $\overline{T}$ & $T_{\min}$ & $P$\\
+\midrule
+$S_1$ & 0 & 13 & 9 & 7.33 & 0 & 7.33\\
+$S_2$ & 4 & 21 & 27 & 17.33 & 4 & \textbf{13.33}\\
+$S_3$ & 9 & 0 & 2 & 3.67 & 0 & 3.67\\
+\midrule
+$\overline{T}$ & 4.33 & 11.33 & 12.67 & & & \\
+$T_{\min}$ & 0 & 0 & 2 & & & \\
+$P$ & 4.33 & 11.33 & 10.67 & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textit{Step 4--5.} The scores of the cells in row $S_2$ are calculated with the alternative taken from the same
+column (Table~\ref{tab:s2}). The smallest score is $S=4$, at $(S_2,D_1)$.
+
+\begin{table}[H]
+\caption{Scores $S=T-\mathit{alt}$ of the cells in row $S_2$ (iteration 2)}\label{tab:s2}
+\centering\small
+\begin{tabular}{lccll}
+\toprule
+Cell & $T$ & $\mathit{alt}$ & (from) & $S$\\
+\midrule
+$(S_2,D_1)$ & 4 & 0 & $(S_1,D_1)$ & 4\\
+$(S_2,D_2)$ & 21 & 0 & $(S_3,D_2)$ & 21\\
+$(S_2,D_4)$ & 27 & 2 & $(S_3,D_4)$ & 25\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textit{Step 6--7.} $x_{21}=\min(10,10)=10$, with cost $10\times6=60$ and $Z=120$. Row $S_2$ and column $D_1$ are
+exhausted together and both are crossed out.
+
+\medskip
+\noindent\textbf{Iteration 3:}\\
+\textit{Step 1.} Only rows $S_1$, $S_3$ and columns $D_2$, $D_4$ are active. Because column $D_1$ was crossed out, the FLC
+of row $S_1$ changes from 2 to 9, so $T_{12}$ drops from 13 to $(10-9)+(10-5)=6$. The FLC values are $F^{row}=(9,5)$ and
+$F^{col}=(5,7)$. This is why $T$ must be recomputed at every iteration.\\
+\textit{Step 2--3.} Table~\ref{tab:t3} shows the largest penalty $P=3.00$ in column $D_2$, so column $D_2$ is selected.
+
+\begin{table}[H]
+\caption{$T$ values, mean penalty, and selected line in iteration 3}\label{tab:t3}
+\centering\small
+\begin{tabular}{l cc c c}
+\toprule
+$T$ & $D_2$ & $D_4$ & $\overline{T}$ & $P$\\
+\midrule
+$S_1$ & 6 & 2 & 4.00 & 2.00\\
+$S_3$ & 0 & 2 & 1.00 & 1.00\\
+\midrule
+$\overline{T}$ & 3.00 & 2.00 & & \\
+$T_{\min}$ & 0 & 2 & & \\
+$P$ & \textbf{3.00} & 0.00 & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textit{Step 4--5.} For $(S_1,D_2)$, $T=6$, $\mathit{alt}=2$ (from $(S_1,D_4)$), so $S=4$. For $(S_3,D_2)$,
+$T=0$, $\mathit{alt}=2$ (from $(S_3,D_4)$), so $S=-2$. The smallest score is $-2$ and cell $(S_3,D_2)$ is selected.\\
+\textit{Step 6--7.} $x_{32}=\min(5,5)=5$, with cost $5\times5=25$ and $Z=145$. Row $S_3$ and column $D_2$ are crossed out.
+
+\medskip
+\noindent\textbf{Iteration 4:} Only cell $(S_1,D_4)$ remains, with $T=0$ and $P=0$, so $x_{14}=\min(15,15)=15$ with cost
+$15\times9=135$. All supplies and demands are exhausted, so go to Step 7:
+\[
+Z=(15\times9)+(10\times6)+(5\times5)+(10\times6)=135+60+25+60=280.
+\]
+The summary of all iterations and the final allocation are shown in Tables~\ref{tab:sum} and~\ref{tab:fin}. The IBFS cost
+of 280 equals the optimal cost obtained by linear programming, so the optimization phase is not needed for this problem.
+Four cells are allocated, fewer than $m+n-1=6$, because supply and demand were exhausted together in iterations 2 and 3
+(degenerate solution).
+
+\begin{table}[H]
+\caption{Summary of the TMA-VAM iterations for Case 1}\label{tab:sum}
+\centering\small
+\begin{tabular}{cccccc}
+\toprule
+Iteration & Selected line & $P$ & Selected cell & $x\times c$ & $Z$\\
+\midrule
+1 & $D_3$ & 18.00 & $(S_3,D_3)$ & $10\times6=60$ & 60\\
+2 & $S_2$ & 13.33 & $(S_2,D_1)$ & $10\times6=60$ & 120\\
+3 & $D_2$ & 3.00 & $(S_3,D_2)$ & $5\times5=25$ & 145\\
+4 & $S_1$ & 0.00 & $(S_1,D_4)$ & $15\times9=135$ & 280\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\caption{Final allocation of the TMA-VAM for Case 1 ($Z=280$)}\label{tab:fin}
+\centering\small
+\begin{tabular}{l cccc|c}
+\toprule
+$x_{ij}$ & Demand 1 & Demand 2 & Demand 3 & Demand 4 & Supply\\
+\midrule
+Supply 1 & & & & 15 ($c=9$) & 0\\
+Supply 2 & 10 ($c=6$) & & & & 0\\
+Supply 3 & & 5 ($c=5$) & 10 ($c=6$) & & 0\\
+\midrule
+Demand & 0 & 0 & 0 & 0 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:lcm} shows the result of the same case when solved using LCM. The allocation differs, which also changes
+the IBFS cost: LCM produces $Z=350$, whereas the TMA-VAM produces $Z=280$.
+
+\begin{table}[H]
+\caption{Allocation of goods when using LCM ($Z=350$)}\label{tab:lcm}
+\centering\small
+\begin{tabular}{l cccc|c}
+\toprule
+$x_{ij}$ & Demand 1 & Demand 2 & Demand 3 & Demand 4 & Supply\\
+\midrule
+Supply 1 & 10 ($c=2$) & & & 5 ($c=9$) & 15\\
+Supply 2 & & & & 10 ($c=20$) & 10\\
+Supply 3 & & 5 ($c=5$) & 10 ($c=6$) & & 15\\
+\midrule
+Demand & 10 & 5 & 10 & 15 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Results and Discussion}
+
+The comparison results of LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM Pasangan (VAM-P), CSVAM, and our proposed approach, the
+TMA-VAM, are presented in this section. The evaluation uses 69 balanced Transportation Problem (TP) datasets from
+several sources to guarantee both structural diversity and real-world application, as shown in Table~\ref{tab:list69}.
+The datasets were taken from journals, so that the assessment is consistent with prior IBFS research, from the authors' own
+problems, and from synthetic and real industrial data. The overall datasets range from small $3\times2$ to large $30\times32$
+and $2\times94$ matrices. All 69 datasets are balanced transportation problems, so the investigation excludes
+unbalanced datasets.
+
+\begingroup\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{longtable}{rllcr}
+\caption{Datasets of Transportation Problem}\label{tab:list69}\\
+\toprule
+No. & Source & Name & Size & Optimal Solution\\
+\midrule
+\endfirsthead
+\toprule
+No. & Source & Name & Size & Optimal Solution\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+1 & Ramadan \& Ramadan, 2012 & G1\_N01 & 3$\times$3 & 5,600 \\
+2 & Amaliah et al., 2019 & G1\_N12 & 3$\times$3 & 425 \\
+3 & Amreen \& Venkateswarlu, 2024 & G1\_N21 & 3$\times$3 & 4,205 \\
+4 & Authors' dataset & G1\_P07 & 3$\times$3 & 291 \\
+5 & Authors' dataset & G1\_P11 & 3$\times$2 & 600 \\
+6 & Wireko et al., 2025 & G1\_P17 & 3$\times$3 & 475 \\
+7 & Wireko et al., 2025 & G1\_P18 & 3$\times$3 & 555 \\
+8 & Wireko et al., 2025 & G1\_P19 & 3$\times$3 & 1,390 \\
+9 & Edward Samuel, 2012 & G2\_N02 & 3$\times$4 & 28 \\
+10 & Juman \& Hoque, 2015 & G2\_N14 & 3$\times$4 & 920 \\
+11 & Ahmed et al., 2016 & G2\_N15 & 3$\times$4 & 156 \\
+12 & Rafi \& Islam, 2020 & G2\_N22 & 3$\times$4 & 12,075 \\
+13 & Kaur et al., 2018 & G2\_N23 & 3$\times$4 & 23 \\
+14 & Authors' dataset & G2\_P12 & 3$\times$4 & 180 \\
+15 & Ji \& Chu, 2002 & G3\_N31 & 3$\times$4 & 1,480 \\
+16 & Amreen et al., 2024 & G3\_N33 & 3$\times$3 & 1,250 \\
+17 & Authors' dataset & G3\_N35 & 3$\times$4 & 280 \\
+18 & Ahmed et al., 2016 & G3\_P02 & 3$\times$4 & 2,850 \\
+19 & Authors' dataset & G3\_P03 & 3$\times$4 & 149 \\
+20 & Authors' dataset & G3\_P04 & 3$\times$4 & 450 \\
+21 & Authors' dataset & G3\_P09 & 3$\times$3 & 845 \\
+22 & Boah et al., 2026 & G3\_P13 & 3$\times$4 & 3,210 \\
+23 & Wireko et al., 2025 & G3\_P20 & 3$\times$4 & 3,320 \\
+24 & Authors' dataset & G3\_S07 & 3$\times$4 & 305 \\
+25 & Das et al., 2014 & G4\_N07 & 3$\times$4 & 1,160 \\
+26 & Amaliah et al., 2019 & G4\_N10 & 3$\times$4 & 910 \\
+27 & Amaliah et al., 2019 & G4\_N11 & 3$\times$4 & 2,460 \\
+28 & Amreen \& Venkateswarlu, 2024 & G4\_N16 & 3$\times$4 & 1,510 \\
+29 & Amreen \& Venkateswarlu, 2024 & G4\_N17 & 3$\times$4 & 743 \\
+30 & Juman \& Hoque, 2015 & G4\_N25 & 3$\times$4 & 809 \\
+31 & Kousalya \& Malarvizhi, 2016 & G4\_N29 & 3$\times$4 & 3,857 \\
+32 & Authors' dataset & G4\_P01 & 3$\times$4 & 605 \\
+33 & Wireko et al., 2025 & G5\_N06 & 4$\times$4 & 7,750 \\
+34 & Amreen \& Venkateswarlu, 2024 & G5\_N13 & 3$\times$3 & 4,525 \\
+35 & Authors' dataset & G5\_N18 & 3$\times$4 & 1,650 \\
+36 & Juman \& Hoque, 2015 & G5\_N24 & 3$\times$4 & 3,460 \\
+37 & Korukoğlu \& Ballı, 2011 & G5\_N27 & 5$\times$5 & 59,356 \\
+38 & Authors' dataset & G5\_N28 & 4$\times$4 & 2,090 \\
+39 & Ahmed et al., 2015 & G5\_N30 & 3$\times$3 & 465 \\
+40 & Kaur et al., 2018 & G6\_N04 & 3$\times$5 & 1,580 \\
+41 & Das et al., 2014 & G6\_N09 & 4$\times$4 & 111 \\
+42 & Babu et al., 2020 & G6\_N32 & 4$\times$5 & 1,780 \\
+43 & Sahito, 2021 & G6\_N34 & 4$\times$5 & 510 \\
+44 & Authors' dataset & G6\_P05 & 3$\times$5 & 290 \\
+45 & Authors' dataset & G6\_P10 & 4$\times$6 & 212 \\
+46 & Authors' dataset & G6\_RBSM1 & 5$\times$5 & 18,855 \\
+47 & Authors' dataset & G6\_RBSM2 & 5$\times$5 & 153,500 \\
+48 & Authors' dataset & G6\_S04 & 5$\times$7 & 3,125 \\
+49 & Karagul \& Sahin, 2020 & G7\_N03 & 5$\times$5 & 1,102 \\
+50 & Ahmed et al., 2016 & G7\_N05 & 4$\times$4 & 410 \\
+51 & Patel et al., 2017 & G7\_N26 & 4$\times$5 & 490 \\
+52 & Authors' dataset & G7\_P06 & 4$\times$4 & 49 \\
+53 & Authors' dataset & G7\_P08 & 4$\times$6 & 10,625 \\
+54 & Authors' dataset & G7\_P14 & 3$\times$5 & 175 \\
+55 & Authors' dataset & G7\_P15 & 3$\times$6 & 10,830 \\
+56 & Authors' dataset & G7\_P16 & 4$\times$3 & 325 \\
+57 & Amaliah et al., 2026 & G8\_RBSM3 & 11$\times$12 & 1,044,180 \\
+58 & Authors' dataset & G8\_RBSM4 & 11$\times$12 & 92,212 \\
+59 & Amaliah et al., 2026 & G8\_RBSM5 & 11$\times$12 & 116,020 \\
+60 & Authors' dataset & G8\_S01 & 10$\times$10 & 5,067 \\
+61 & Authors' dataset & G8\_S02 & 15$\times$15 & 1,080 \\
+62 & Authors' dataset & G8\_S03 & 13$\times$13 & 885 \\
+63 & Authors' dataset & G8\_S05 & 22$\times$21 & 1,586 \\
+64 & Authors' dataset & G8\_S06 & 30$\times$32 & 4,702 \\
+65 & Amaliah et al., 2026 & G9\_R1 & 2$\times$94 & 12,928,429 \\
+66 & Amaliah et al., 2026 & G9\_R2 & 2$\times$94 & 13,657,053 \\
+67 & Amaliah et al., 2026 & G9\_R3 & 2$\times$94 & 12,296,587 \\
+68 & Amaliah et al., 2026 & G9\_R4 & 2$\times$94 & 14,117,586 \\
+69 & Amaliah et al., 2026 & G9\_R5 & 2$\times$94 & 14,017,419 \\
+\end{longtable}
+\endgroup
+
+All datasets are available at \url{https://its.id/m/Lampiran_Dataset_TMA-VAM}. For instance, G1\_N01 is the first dataset,
+which was obtained from Ramadan and Ramadan. It consists of three supplies and three demands, which are represented in a
+$3\times3$ matrix with an optimal solution of 5,600. The optimal solutions were derived with linear programming, and each
+method was implemented in C or C++ (CSVAM in Python) and run on the same problem files. The source programs of the compared
+methods were run as provided; only the way input files are read and bugs that made programs hang were corrected.
+The optimal solutions and IBFS results of each method are shown in Table~\ref{tab:ibfs69}. TMA-VAM obtains the optimal
+solution in most datasets: it reaches the optimal solution in 55 of 69 datasets. For example, G1\_P19 has an optimal solution
+of 1,390, and the IBFS result of TMA-VAM is 1,390, whereas LCM gives 1,450, VAM 1,500, and SSM and SAM 1,450.
+
+\begingroup\fontsize{6.3}{7.4}\selectfont\setlength{\tabcolsep}{1.6pt}
+\begin{longtable}{rlrrrrrrrrrr}
+\caption{IBFS Results of Each Method and Optimal Solutions}\label{tab:ibfs69}\\
+\toprule
+No. & Name & LCM & VAM & TOCM-MT & BCE & SSM & SAM & VAM-P & CSVAM & TMA-VAM & Optimal Solution\\
+\midrule
+\endfirsthead
+\toprule
+No. & Name & LCM & VAM & TOCM-MT & BCE & SSM & SAM & VAM-P & CSVAM & TMA-VAM & Optimal Solution\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+1 & G1\_N01 & 5,600* & 5,600* & 5,600* & 5,600* & 5,600* & 5,600* & 5,600* & 5,600* & 5,600* & 5,600 \\
+2 & G1\_N12 & 433 & 425* & 439 & 439 & 425* & 425* & 425* & 425* & 425* & 425 \\
+3 & G1\_N21 & 4,329 & 4,205* & 4,205* & 4,429 & 4,205* & 4,205* & 4,205* & 4,205* & 4,205* & 4,205 \\
+4 & G1\_P07 & 319 & 327 & 291* & 291* & 291* & 291* & 291* & 291* & 291* & 291 \\
+5 & G1\_P11 & 600* & 600* & 600* & 600* & 600* & 600* & 600* & 600* & 600* & 600 \\
+6 & G1\_P17 & 605 & 490 & 475* & 490 & 490 & 475* & 475* & 475* & 475* & 475 \\
+7 & G1\_P18 & 555* & 555* & 555* & 555* & 555* & 555* & 555* & 555* & 555* & 555 \\
+8 & G1\_P19 & 1,450 & 1,500 & 1,440 & 1,450 & 1,450 & 1,450 & 1,390* & 1,390* & 1,390* & 1,390 \\
+9 & G2\_N02 & 28* & 28* & 28* & 28* & 28* & 28* & 28* & 28* & 28* & 28 \\
+10 & G2\_N14 & 960 & 960 & 930 & 920* & 920* & 920* & 920* & 920* & 920* & 920 \\
+11 & G2\_N15 & 156* & 156* & 156* & 156* & 156* & 156* & 156* & 156* & 156* & 156 \\
+12 & G2\_N22 & 12,825 & 12,075* & 12,200 & 12,700 & 12,075* & 12,075* & 12,075* & 12,075* & 12,075* & 12,075 \\
+13 & G2\_N23 & 23* & 23* & 23* & 23* & 23* & 23* & 23* & 23* & 23* & 23 \\
+14 & G2\_P12 & 200 & 180* & 180* & 160$^{\dagger}$ & 180* & 180* & 180* & 180* & 180* & 180 \\
+15 & G3\_N31 & 1,480* & 1,480* & 1,480* & 1,480* & 1,480* & 1,480* & 1,480* & 1,480* & 1,480* & 1,480 \\
+16 & G3\_N33 & 1,310 & 1,430 & 1,250* & 1,310 & 1,310 & 1,310 & 1,250* & 1,250* & 1,250* & 1,250 \\
+17 & G3\_N35 & 320 & 320 & 280* & 280* & 280* & 280* & 280* & 280* & 280* & 280 \\
+18 & G3\_P02 & 2,900 & 2,850* & 2,850* & 2,850* & 2,900 & 2,850* & 2,850* & 2,850* & 2,850* & 2,850 \\
+19 & G3\_P03 & 150 & 149* & 149* & 149* & 149* & 149* & 149* & 149* & 149* & 149 \\
+20 & G3\_P04 & 450* & 450* & 450* & 590 & 450* & 450* & 450* & 450* & 450* & 450 \\
+21 & G3\_P09 & 845* & 845* & 845* & 845* & 845* & 845* & 845* & 845* & 845* & 845 \\
+22 & G3\_P13 & 3,450 & 3,210* & 3,210* & 3,450 & 3,450 & 3,450 & 3,210* & 3,210* & 3,210* & 3,210 \\
+23 & G3\_P20 & 3,620 & 3,320* & 3,620 & 3,320* & 3,500 & 3,500 & 3,320* & 3,320* & 3,320* & 3,320 \\
+24 & G3\_S07 & 326 & 326 & 305* & 305* & 326 & 326 & 326 & 326 & 326 & 305 \\
+25 & G4\_N07 & 1,165 & 1,220 & 1,160* & 1,170 & 1,165 & 1,165 & 1,165 & 1,165 & 1,165 & 1,160 \\
+26 & G4\_N10 & 990 & 990 & 910* & 910* & 960 & 960 & 960 & 910* & 990 & 910 \\
+27 & G4\_N11 & 2,980 & 2,980 & 2,500 & 2,460* & 2,500 & 2,500 & 2,500 & 2,500 & 2,460* & 2,460 \\
+28 & G4\_N16 & 1,650 & 1,590 & 1,530 & 1,530 & 1,510* & 1,510* & 1,590 & 1,510* & 1,590 & 1,510 \\
+29 & G4\_N17 & 814 & 779 & 743* & 743* & 743* & 743* & 779 & 743* & 743* & 743 \\
+30 & G4\_N25 & 894 & 849 & 809* & 809* & 809* & 809* & 849 & 809* & 809* & 809 \\
+31 & G4\_N29 & 4,504 & 3,857* & 3,857* & 3,857* & 3,857* & 3,857* & 3,857* & 3,857* & 3,857* & 3,857 \\
+32 & G4\_P01 & 615 & 605* & 605* & 615 & 605* & 605* & 605* & 605* & 605* & 605 \\
+33 & G5\_N06 & 8,800 & 8,350 & 7,750* & 8,350 & 7,750* & 7,750* & 7,750* & 7,950 & 7,950 & 7,750 \\
+34 & G5\_N13 & 4,550 & 5,125 & 5,225 & 4,525* & 4,525* & 4,525* & 4,525* & 4,525* & 4,525* & 4,525 \\
+35 & G5\_N18 & 1,885 & 1,745 & 1,650* & 1,695 & 1,650* & 1,695 & 1,650* & 1,650* & 1,650* & 1,650 \\
+36 & G5\_N24 & 3,670 & 3,520 & 3,460* & 3,460* & 3,460* & 3,460* & 3,460* & 3,520 & 3,460* & 3,460 \\
+37 & G5\_N27 & 72,174 & 68,804 & 59,356* & 64,499 & 59,356* & 59,356* & 60,748 & 59,812 & 60,796 & 59,356 \\
+38 & G5\_N28 & 2,330 & 2,090* & 2,090* & 2,090* & 2,090* & 2,540 & 2,090* & 2,090* & 2,090* & 2,090 \\
+39 & G5\_N30 & 473 & 473 & 475 & 475 & 465* & 465* & 475 & 475 & 465* & 465 \\
+40 & G6\_N04 & 1,825 & 1,580* & 1,580* & 1,580* & 1,625 & 1,580* & 1,580* & 1,580* & 1,580* & 1,580 \\
+41 & G6\_N09 & 129 & 114 & 111* & 111* & 111* & 111* & 114 & 111* & 111* & 111 \\
+42 & G6\_N32 & 1,820 & 1,820 & 1,780* & 1,780* & 1,820 & 1,820 & 1,820 & 1,780* & 1,780* & 1,780 \\
+43 & G6\_N34 & 510* & 510* & 510* & 510* & 510* & 510* & 510* & 510* & 510* & 510 \\
+44 & G6\_P05 & 295 & 290* & 290* & 290* & 290* & 290* & 290* & 290* & 290* & 290 \\
+45 & G6\_P10 & 214 & 212* & 212* & 214 & 212* & 212* & 220 & 212* & 212* & 212 \\
+46 & G6\_RBSM1 & 19,260 & 18,855* & 18,855* & 19,035 & 20,925 & 18,855* & 18,855* & 18,855* & 18,855* & 18,855 \\
+47 & G6\_RBSM2 & 156,000 & 153,500* & 153,500* & 153,500* & 176,500 & 153,500* & 153,500* & 153,500* & 153,500* & 153,500 \\
+48 & G6\_S04 & 3,245 & 3,150 & 3,230 & 3,140 & 3,285 & 3,285 & 3,125* & 3,185 & 3,195 & 3,125 \\
+49 & G7\_N03 & 1,123 & 1,104 & 1,127 & 1,137 & 1,134 & 1,134 & 1,103 & 1,102* & 1,103 & 1,102 \\
+50 & G7\_N05 & 435 & 470 & 435 & 410* & 430 & 430 & 435 & 410* & 410* & 410 \\
+51 & G7\_N26 & 748 & 490* & 508 & 490* & 490* & 490* & 502 & 490* & 490* & 490 \\
+52 & G7\_P06 & 49* & 49* & 53 & 49* & 49* & 49* & 49* & 49* & 49* & 49 \\
+53 & G7\_P08 & 10,750 & 11,000 & 10,750 & 10,850 & 10,625* & 10,625* & 10,625* & 10,625* & 10,625* & 10,625 \\
+54 & G7\_P14 & 176 & 175* & 175* & 175* & 175* & 175* & 175* & 175* & 175* & 175 \\
+55 & G7\_P15 & 10,930 & 12,810 & 12,810 & 10,830* & 10,830* & 10,830* & 10,830* & 10,830* & 10,830* & 10,830 \\
+56 & G7\_P16 & 325* & 340 & 325* & 325* & 355 & 355 & 325* & 325* & 325* & 325 \\
+57 & G8\_RBSM3 & 1,044,180* & 1,044,180* & 1,044,180* & 1,044,180* & 1,044,180* & 1,044,180* & 1,044,180* & 1,044,180* & 1,044,180* & 1,044,180 \\
+58 & G8\_RBSM4 & 93,966 & 93,351 & 92,431 & 94,264 & 95,301 & 94,263 & 93,065 & 93,349 & 93,339 & 92,212 \\
+59 & G8\_RBSM5 & 116,020* & 116,020* & 116,020* & 116,020* & 116,020* & 116,020* & 116,020* & 116,020* & 116,020* & 116,020 \\
+60 & G8\_S01 & 6,421 & 5,148 & 5,129 & 4,981$^{\dagger}$ & 5,420 & 5,420 & 5,215 & 5,187 & 5,994 & 5,067 \\
+61 & G8\_S02 & 1,215 & 1,089 & 1,125 & 1,179 & 1,266 & 1,194 & 1,152 & 1,086 & 1,095 & 1,080 \\
+62 & G8\_S03 & 966 & 948 & 1,020 & 1,104 & 1,089 & 1,020 & 891 & 918 & 1,041 & 885 \\
+63 & G8\_S05 & 1,936 & 1,801 & 2,012 & 2,157 & 1,811 & 1,619 & 1,615 & 1,593 & 1,687 & 1,586 \\
+64 & G8\_S06 & 5,837 & 5,409 & 5,399 & 5,497 & 4,631$^{\dagger}$ & 4,271$^{\dagger}$ & 5,012 & 4,829 & 4,952 & 4,702 \\
+65 & G9\_R1 & 13,053,652 & 12,928,429* & 12,965,785 & 12,928,429* & 12,928,429* & 12,928,429* & 12,928,429* & 12,928,429* & 12,928,429* & 12,928,429 \\
+66 & G9\_R2 & 13,809,464 & 13,657,053* & 13,700,907 & 13,657,053* & 13,657,053* & 13,657,053* & 13,657,053* & 13,657,053* & 13,657,053* & 13,657,053 \\
+67 & G9\_R3 & 12,352,965 & 12,296,587* & 12,322,885 & 12,296,587* & 12,296,587* & 12,296,587* & 12,296,587* & 12,296,587* & 12,296,587* & 12,296,587 \\
+68 & G9\_R4 & 14,274,203 & 14,117,586* & 14,166,940 & 14,117,586* & 14,117,586* & 14,117,586* & 14,117,586* & 14,117,586* & 14,117,586* & 14,117,586 \\
+69 & G9\_R5 & 14,177,901 & 14,017,419* & 14,074,887 & 14,017,419* & 14,017,419* & 14,017,419* & 14,017,419* & 14,017,419* & 14,017,419* & 14,017,419 \\
+\end{longtable}
+\endgroup
+
+A result marked with an asterisk is equal to the optimal solution. A result marked with a dagger is below the optimal cost, which means that the
+solution is infeasible (it occurs for BCE in two problems and for SSM and SAM in one problem each), and such results are not counted as optimal.
+
+
+The relationship between the quality of IBFS and the optimization effort is explained as follows. Solving a TP to the optimal
+state involves two phases: the first phase obtains an IBFS, followed by an optimality enhancement phase that uses the
+stepping-stone (SS) method. The SS phase can be either minimized or skipped when the IBFS is already optimal. A method that
+produces an IBFS of higher quality, or equal to the optimal solution, therefore reduces the overall computational cost, even
+if its IBFS phase is slightly more complex. The results in Table~\ref{tab:ibfs69} confirm this: TMA-VAM produces an IBFS equal
+to the optimal solution in 55 of 69 datasets, indicating that the SS phase is unnecessary in those cases.
+
+The optimal solutions from 69 datasets of LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM-P, CSVAM, and TMA-VAM are shown in
+Table~\ref{tab:acc69} with their Accuracy Percentage (AP), which was calculated using Equation~\ref{eq:ap}. The Accuracy is
+the number (frequency) of datasets reaching optimal solutions compared to the total number of datasets, stated as a
+percentage. The total numbers of optimal IBFS of LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM-P, CSVAM, and TMA-VAM are
+sequentially 14, 36, 42, 42, 45, 48, 48, 55, and 55. Subsequently, the accuracy percentages of each method are
+20.29\%, 52.17\%, 60.87\%, 60.87\%, 65.22\%, 69.57\%, 69.57\%, 79.71\%, and 79.71\%. Therefore,
+TMA-VAM and CSVAM have given the highest accuracy percentage.
+\begin{equation}\label{eq:ap}
+AP=\frac{\text{Total Number of Optimal IBFS from Datasets}}{\text{Total Number of Datasets}}\times100\%
+\end{equation}
+
+\begin{table}[H]
+\caption{Accuracy Percentage (\%) of Each Method}\label{tab:acc69}
+\centering\small
+\begin{tabular}{rlcc}
+\toprule
+No. & Method & Optimal & Accuracy (\%)\\
+\midrule
+1 & LCM & 14 & 20.29 \\
+2 & VAM & 36 & 52.17 \\
+3 & TOCM-MT & 42 & 60.87 \\
+4 & BCE & 42 & 60.87 \\
+5 & SSM & 45 & 65.22 \\
+6 & SAM & 48 & 69.57 \\
+7 & VAM-P & 48 & 69.57 \\
+8 & CSVAM & 55 & 79.71 \\
+9 & TMA-VAM & 55 & 79.71 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:acc} represents Table~\ref{tab:acc69} using graphics. As can be seen, there has been a significant increase in
+the accuracy percentage. While LCM only reaches 20.29\% accuracy, TMA-VAM can reach 79.71\%. This result shows that TMA-VAM is
+reliable in solving many transportation problems. TMA-VAM and CSVAM are equal in the number of optimal solutions, but they
+are not optimal in the same datasets: they differ in 6 datasets.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.82\textwidth,height=6.2cm,ymin=0,ymax=100,ytick distance=10,
+  title={\textit{\textbf{Accuracy (\%)}}},title style={font=\small},
+  symbolic x coords={LCM,VAM,TOCM-MT,BCE,SSM,SAM,VAM-P,CSVAM,TMA-VAM},xtick=data,
+  x tick label style={font=\scriptsize\bfseries},y tick label style={font=\scriptsize},
+  enlarge x limits=0.07,ymajorgrids=true,grid style={gray!30},
+  nodes near coords,every node near coord/.append style={font=\scriptsize,above},point meta=explicit symbolic]
+\addplot[color=plotblue,mark=*,mark size=1.8pt,thick] coordinates {
+ (LCM,20.29)[20.29] (VAM,52.17)[52.17] (TOCM-MT,60.87)[60.87] (BCE,60.87)[60.87] (SSM,65.22)[65.22] (SAM,69.57)[69.57] (VAM-P,69.57)[69.57] (CSVAM,79.71)[79.71] (TMA-VAM,79.71)[79.71]};
+\end{axis}
+\end{tikzpicture}
+\caption{Accuracy Percentage (\%) of Each Method}\label{fig:acc}
+\end{figure}
+
+
+The Deviation Percentage (Dv) is shown in Table~\ref{tab:dv69}, which was calculated using Equation~\ref{eq:dv}.
+Table~\ref{tab:dv69} shows the Dv of LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM-P, CSVAM, and TMA-VAM from the optimal solution.
+The zero number indicates that the IBFS result of each method is equal to the optimal solution. The positive number
+indicates that the IBFS result is not optimal. It is impossible to obtain a negative number of Dv for a feasible
+solution because the IBFS result cannot be less than the optimal solution. For example, G1\_P19, the Dv of TMA-VAM is zero. This
+zero number indicates that the IBFS result of TMA-VAM is equal to the optimal solution. While G8\_S01, the Dv of TMA-VAM is
+18.29\%. It indicates that the IBFS result of TMA-VAM is not optimal. As shown in Table~\ref{tab:ibfs69}, the optimal solution
+of G8\_S01 is 5,067, and TMA-VAM can only reach 5,994. Infeasible results (dagger) are left out of the average.
+\begin{equation}\label{eq:dv}
+Dv=\frac{IBFS-\text{Optimal Solution}}{\text{Optimal Solution}}
+\end{equation}
+
+\begingroup\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{longtable}{rlrrrrrrrrr}
+\caption{Deviation Percentage (\%) of Each Method}\label{tab:dv69}\\
+\toprule
+No. & Name & LCM & VAM & TOCM-MT & BCE & SSM & SAM & VAM-P & CSVAM & TMA-VAM\\
+\midrule
+\endfirsthead
+\toprule
+No. & Name & LCM & VAM & TOCM-MT & BCE & SSM & SAM & VAM-P & CSVAM & TMA-VAM\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+1 & G1\_N01 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+2 & G1\_N12 & 1.88 & 0.00 & 3.29 & 3.29 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+3 & G1\_N21 & 2.95 & 0.00 & 0.00 & 5.33 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+4 & G1\_P07 & 9.62 & 12.37 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+5 & G1\_P11 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+6 & G1\_P17 & 27.37 & 3.16 & 0.00 & 3.16 & 3.16 & 0.00 & 0.00 & 0.00 & 0.00 \\
+7 & G1\_P18 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+8 & G1\_P19 & 4.32 & 7.91 & 3.60 & 4.32 & 4.32 & 4.32 & 0.00 & 0.00 & 0.00 \\
+9 & G2\_N02 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+10 & G2\_N14 & 4.35 & 4.35 & 1.09 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+11 & G2\_N15 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+12 & G2\_N22 & 6.21 & 0.00 & 1.04 & 5.18 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+13 & G2\_N23 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+14 & G2\_P12 & 11.11 & 0.00 & 0.00 & $\dagger$ & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+15 & G3\_N31 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+16 & G3\_N33 & 4.80 & 14.40 & 0.00 & 4.80 & 4.80 & 4.80 & 0.00 & 0.00 & 0.00 \\
+17 & G3\_N35 & 14.29 & 14.29 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+18 & G3\_P02 & 1.75 & 0.00 & 0.00 & 0.00 & 1.75 & 0.00 & 0.00 & 0.00 & 0.00 \\
+19 & G3\_P03 & 0.67 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+20 & G3\_P04 & 0.00 & 0.00 & 0.00 & 31.11 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+21 & G3\_P09 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+22 & G3\_P13 & 7.48 & 0.00 & 0.00 & 7.48 & 7.48 & 7.48 & 0.00 & 0.00 & 0.00 \\
+23 & G3\_P20 & 9.04 & 0.00 & 9.04 & 0.00 & 5.42 & 5.42 & 0.00 & 0.00 & 0.00 \\
+24 & G3\_S07 & 6.89 & 6.89 & 0.00 & 0.00 & 6.89 & 6.89 & 6.89 & 6.89 & 6.89 \\
+25 & G4\_N07 & 0.43 & 5.17 & 0.00 & 0.86 & 0.43 & 0.43 & 0.43 & 0.43 & 0.43 \\
+26 & G4\_N10 & 8.79 & 8.79 & 0.00 & 0.00 & 5.49 & 5.49 & 5.49 & 0.00 & 8.79 \\
+27 & G4\_N11 & 21.14 & 21.14 & 1.63 & 0.00 & 1.63 & 1.63 & 1.63 & 1.63 & 0.00 \\
+28 & G4\_N16 & 9.27 & 5.30 & 1.32 & 1.32 & 0.00 & 0.00 & 5.30 & 0.00 & 5.30 \\
+29 & G4\_N17 & 9.56 & 4.85 & 0.00 & 0.00 & 0.00 & 0.00 & 4.85 & 0.00 & 0.00 \\
+30 & G4\_N25 & 10.51 & 4.94 & 0.00 & 0.00 & 0.00 & 0.00 & 4.94 & 0.00 & 0.00 \\
+31 & G4\_N29 & 16.77 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+32 & G4\_P01 & 1.65 & 0.00 & 0.00 & 1.65 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+33 & G5\_N06 & 13.55 & 7.74 & 0.00 & 7.74 & 0.00 & 0.00 & 0.00 & 2.58 & 2.58 \\
+34 & G5\_N13 & 0.55 & 13.26 & 15.47 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+35 & G5\_N18 & 14.24 & 5.76 & 0.00 & 2.73 & 0.00 & 2.73 & 0.00 & 0.00 & 0.00 \\
+36 & G5\_N24 & 6.07 & 1.73 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 1.73 & 0.00 \\
+37 & G5\_N27 & 21.60 & 15.92 & 0.00 & 8.66 & 0.00 & 0.00 & 2.35 & 0.77 & 2.43 \\
+38 & G5\_N28 & 11.48 & 0.00 & 0.00 & 0.00 & 0.00 & 21.53 & 0.00 & 0.00 & 0.00 \\
+39 & G5\_N30 & 1.72 & 1.72 & 2.15 & 2.15 & 0.00 & 0.00 & 2.15 & 2.15 & 0.00 \\
+40 & G6\_N04 & 15.51 & 0.00 & 0.00 & 0.00 & 2.85 & 0.00 & 0.00 & 0.00 & 0.00 \\
+41 & G6\_N09 & 16.22 & 2.70 & 0.00 & 0.00 & 0.00 & 0.00 & 2.70 & 0.00 & 0.00 \\
+42 & G6\_N32 & 2.25 & 2.25 & 0.00 & 0.00 & 2.25 & 2.25 & 2.25 & 0.00 & 0.00 \\
+43 & G6\_N34 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+44 & G6\_P05 & 1.72 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+45 & G6\_P10 & 0.94 & 0.00 & 0.00 & 0.94 & 0.00 & 0.00 & 3.77 & 0.00 & 0.00 \\
+46 & G6\_RBSM1 & 2.15 & 0.00 & 0.00 & 0.95 & 10.98 & 0.00 & 0.00 & 0.00 & 0.00 \\
+47 & G6\_RBSM2 & 1.63 & 0.00 & 0.00 & 0.00 & 14.98 & 0.00 & 0.00 & 0.00 & 0.00 \\
+48 & G6\_S04 & 3.84 & 0.80 & 3.36 & 0.48 & 5.12 & 5.12 & 0.00 & 1.92 & 2.24 \\
+49 & G7\_N03 & 1.91 & 0.18 & 2.27 & 3.18 & 2.90 & 2.90 & 0.09 & 0.00 & 0.09 \\
+50 & G7\_N05 & 6.10 & 14.63 & 6.10 & 0.00 & 4.88 & 4.88 & 6.10 & 0.00 & 0.00 \\
+51 & G7\_N26 & 52.65 & 0.00 & 3.67 & 0.00 & 0.00 & 0.00 & 2.45 & 0.00 & 0.00 \\
+52 & G7\_P06 & 0.00 & 0.00 & 8.16 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+53 & G7\_P08 & 1.18 & 3.53 & 1.18 & 2.12 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+54 & G7\_P14 & 0.57 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+55 & G7\_P15 & 0.92 & 18.28 & 18.28 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+56 & G7\_P16 & 0.00 & 4.62 & 0.00 & 0.00 & 9.23 & 9.23 & 0.00 & 0.00 & 0.00 \\
+57 & G8\_RBSM3 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+58 & G8\_RBSM4 & 1.90 & 1.24 & 0.24 & 2.23 & 3.35 & 2.22 & 0.93 & 1.23 & 1.22 \\
+59 & G8\_RBSM5 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+60 & G8\_S01 & 26.72 & 1.60 & 1.22 & $\dagger$ & 6.97 & 6.97 & 2.92 & 2.37 & 18.29 \\
+61 & G8\_S02 & 12.50 & 0.83 & 4.17 & 9.17 & 17.22 & 10.56 & 6.67 & 0.56 & 1.39 \\
+62 & G8\_S03 & 9.15 & 7.12 & 15.25 & 24.75 & 23.05 & 15.25 & 0.68 & 3.73 & 17.63 \\
+63 & G8\_S05 & 22.07 & 13.56 & 26.86 & 36.00 & 14.19 & 2.08 & 1.83 & 0.44 & 6.37 \\
+64 & G8\_S06 & 24.14 & 15.04 & 14.82 & 16.91 & $\dagger$ & $\dagger$ & 6.59 & 2.70 & 5.32 \\
+65 & G9\_R1 & 0.97 & 0.00 & 0.29 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+66 & G9\_R2 & 1.12 & 0.00 & 0.32 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+67 & G9\_R3 & 0.46 & 0.00 & 0.21 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+68 & G9\_R4 & 1.11 & 0.00 & 0.35 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+69 & G9\_R5 & 1.14 & 0.00 & 0.41 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+\midrule
+\multicolumn{2}{l}{Average} & 6.80 & 3.57 & 2.11 & 2.78 & 2.34 & 1.80 & 1.03 & 0.42 & 1.14 \\
+\end{longtable}
+\endgroup
+
+
+The average Dv of LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM-P, CSVAM, and TMA-VAM is 6.80\%, 3.57\%, 2.11\%, 2.78\%, 2.34\%,
+1.80\%, 1.03\%, 0.42\%, and 1.14\%, so TMA-VAM has the third lowest average Dv, behind CSVAM and VAM-P. TMA-VAM
+therefore finds the optimal solution as often as CSVAM, but its errors on the larger problems are bigger: its largest Dv are
+18.29\% on G8\_S01 and 17.63\% on G8\_S03, where VAM-P deviates by 2.92\% and 0.68\% and CSVAM by 2.37\% and 3.73\%.
+
+
+The Improvement Percentage (IP) results are shown in Table~\ref{tab:ip69}, which was calculated using Equation~\ref{eq:ip}.
+Table~\ref{tab:ip69} consists of the IP of TMA-VAM over the compared methods, which are LCM, VAM, TOCM-MT, BCE, SSM, SAM,
+VAM-P, and CSVAM. The positive number indicates that TMA-VAM generates an IBFS value that is less than the compared methods.
+In other ways, the implementation of TMA-VAM is better. The negative number indicates that TMA-VAM generates an IBFS value
+that is more than that of the compared methods. Meanwhile, the zero number indicates that TMA-VAM generates the same IBFS
+value as the compared methods. For example, G1\_P17, the IP of TMA-VAM over LCM is 21.49. It indicates that TMA-VAM generates
+an IBFS value that is less than LCM. From Table~\ref{tab:ibfs69}, LCM's IBFS result is 605, while TMA-VAM is 475. The optimal
+solution of the dataset mentioned is 475, which is equal to TMA-VAM's IBFS result. While G8\_S05, the IP of TMA-VAM over CSVAM
+is $-5.90$. It indicates that TMA-VAM generates an IBFS value that is more than CSVAM. As shown in Table~\ref{tab:ibfs69},
+CSVAM's IBFS result is 1,593. TMA-VAM can only reach 1,687.
+\begin{equation}\label{eq:ip}
+IP=\frac{(IBFS\ \text{of compared method})-(IBFS\ \text{of TMA-VAM})}{IBFS\ \text{of compared method}}
+\end{equation}
+
+\begingroup\scriptsize\setlength{\tabcolsep}{5pt}
+\begin{longtable}{rlrrrrrrrr}
+\caption{The Improvement Percentage (\%) of TMA-VAM Over LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM-P, and CSVAM}\label{tab:ip69}\\
+\toprule
+No. & Name & LCM & VAM & TOCM-MT & BCE & SSM & SAM & VAM-P & CSVAM\\
+\midrule
+\endfirsthead
+\toprule
+No. & Name & LCM & VAM & TOCM-MT & BCE & SSM & SAM & VAM-P & CSVAM\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+1 & G1\_N01 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+2 & G1\_N12 & 1.85 & 0.00 & 3.19 & 3.19 & 0.00 & 0.00  & 0.00 & 0.00 \\
+3 & G1\_N21 & 2.86 & 0.00 & 0.00 & 5.06 & 0.00 & 0.00  & 0.00 & 0.00 \\
+4 & G1\_P07 & 8.78 & 11.01 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+5 & G1\_P11 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+6 & G1\_P17 & 21.49 & 3.06 & 0.00 & 3.06 & 3.06 & 0.00  & 0.00 & 0.00 \\
+7 & G1\_P18 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+8 & G1\_P19 & 4.14 & 7.33 & 3.47 & 4.14 & 4.14 & 4.14  & 0.00 & 0.00 \\
+9 & G2\_N02 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+10 & G2\_N14 & 4.17 & 4.17 & 1.08 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+11 & G2\_N15 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+12 & G2\_N22 & 5.85 & 0.00 & 1.02 & 4.92 & 0.00 & 0.00  & 0.00 & 0.00 \\
+13 & G2\_N23 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+14 & G2\_P12 & 10.00 & 0.00 & 0.00 & $\dagger$ & 0.00 & 0.00  & 0.00 & 0.00 \\
+15 & G3\_N31 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+16 & G3\_N33 & 4.58 & 12.59 & 0.00 & 4.58 & 4.58 & 4.58  & 0.00 & 0.00 \\
+17 & G3\_N35 & 12.50 & 12.50 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+18 & G3\_P02 & 1.72 & 0.00 & 0.00 & 0.00 & 1.72 & 0.00  & 0.00 & 0.00 \\
+19 & G3\_P03 & 0.67 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+20 & G3\_P04 & 0.00 & 0.00 & 0.00 & 23.73 & 0.00 & 0.00  & 0.00 & 0.00 \\
+21 & G3\_P09 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+22 & G3\_P13 & 6.96 & 0.00 & 0.00 & 6.96 & 6.96 & 6.96  & 0.00 & 0.00 \\
+23 & G3\_P20 & 8.29 & 0.00 & 8.29 & 0.00 & 5.14 & 5.14  & 0.00 & 0.00 \\
+24 & G3\_S07 & 0.00 & 0.00 & -6.89 & -6.89 & 0.00 & 0.00  & 0.00 & 0.00 \\
+25 & G4\_N07 & 0.00 & 4.51 & -0.43 & 0.43 & 0.00 & 0.00  & 0.00 & 0.00 \\
+26 & G4\_N10 & 0.00 & 0.00 & -8.79 & -8.79 & -3.12 & -3.12  & -3.12 & -8.79 \\
+27 & G4\_N11 & 17.45 & 17.45 & 1.60 & 0.00 & 1.60 & 1.60  & 1.60 & 1.60 \\
+28 & G4\_N16 & 3.64 & 0.00 & -3.92 & -3.92 & -5.30 & -5.30  & 0.00 & -5.30 \\
+29 & G4\_N17 & 8.72 & 4.62 & 0.00 & 0.00 & 0.00 & 0.00  & 4.62 & 0.00 \\
+30 & G4\_N25 & 9.51 & 4.71 & 0.00 & 0.00 & 0.00 & 0.00  & 4.71 & 0.00 \\
+31 & G4\_N29 & 14.37 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+32 & G4\_P01 & 1.63 & 0.00 & 0.00 & 1.63 & 0.00 & 0.00  & 0.00 & 0.00 \\
+33 & G5\_N06 & 9.66 & 4.79 & -2.58 & 4.79 & -2.58 & -2.58  & -2.58 & 0.00 \\
+34 & G5\_N13 & 0.55 & 11.71 & 13.40 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+35 & G5\_N18 & 12.47 & 5.44 & 0.00 & 2.65 & 0.00 & 2.65  & 0.00 & 0.00 \\
+36 & G5\_N24 & 5.72 & 1.70 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 1.70 \\
+37 & G5\_N27 & 15.76 & 11.64 & -2.43 & 5.74 & -2.43 & -2.43  & -0.08 & -1.65 \\
+38 & G5\_N28 & 10.30 & 0.00 & 0.00 & 0.00 & 0.00 & 17.72  & 0.00 & 0.00 \\
+39 & G5\_N30 & 1.69 & 1.69 & 2.11 & 2.11 & 0.00 & 0.00  & 2.11 & 2.11 \\
+40 & G6\_N04 & 13.42 & 0.00 & 0.00 & 0.00 & 2.77 & 0.00  & 0.00 & 0.00 \\
+41 & G6\_N09 & 13.95 & 2.63 & 0.00 & 0.00 & 0.00 & 0.00  & 2.63 & 0.00 \\
+42 & G6\_N32 & 2.20 & 2.20 & 0.00 & 0.00 & 2.20 & 2.20  & 2.20 & 0.00 \\
+43 & G6\_N34 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+44 & G6\_P05 & 1.69 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+45 & G6\_P10 & 0.93 & 0.00 & 0.00 & 0.93 & 0.00 & 0.00  & 3.64 & 0.00 \\
+46 & G6\_RBSM1 & 2.10 & 0.00 & 0.00 & 0.95 & 9.89 & 0.00  & 0.00 & 0.00 \\
+47 & G6\_RBSM2 & 1.60 & 0.00 & 0.00 & 0.00 & 13.03 & 0.00  & 0.00 & 0.00 \\
+48 & G6\_S04 & 1.54 & -1.43 & 1.08 & -1.75 & 2.74 & 2.74  & -2.24 & -0.31 \\
+49 & G7\_N03 & 1.78 & 0.09 & 2.13 & 2.99 & 2.73 & 2.73  & 0.00 & -0.09 \\
+50 & G7\_N05 & 5.75 & 12.77 & 5.75 & 0.00 & 4.65 & 4.65  & 5.75 & 0.00 \\
+51 & G7\_N26 & 34.49 & 0.00 & 3.54 & 0.00 & 0.00 & 0.00  & 2.39 & 0.00 \\
+52 & G7\_P06 & 0.00 & 0.00 & 7.55 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+53 & G7\_P08 & 1.16 & 3.41 & 1.16 & 2.07 & 0.00 & 0.00  & 0.00 & 0.00 \\
+54 & G7\_P14 & 0.57 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+55 & G7\_P15 & 0.91 & 15.46 & 15.46 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+56 & G7\_P16 & 0.00 & 4.41 & 0.00 & 0.00 & 8.45 & 8.45  & 0.00 & 0.00 \\
+57 & G8\_RBSM3 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+58 & G8\_RBSM4 & 0.67 & 0.01 & -0.98 & 0.98 & 2.06 & 0.98  & -0.29 & 0.01 \\
+59 & G8\_RBSM5 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+60 & G8\_S01 & 6.65 & -16.43 & -16.86 & $\dagger$ & -10.59 & -10.59  & -14.94 & -15.56 \\
+61 & G8\_S02 & 9.88 & -0.55 & 2.67 & 7.12 & 13.51 & 8.29  & 4.95 & -0.83 \\
+62 & G8\_S03 & -7.76 & -9.81 & -2.06 & 5.71 & 4.41 & -2.06  & -16.84 & -13.40 \\
+63 & G8\_S05 & 12.86 & 6.33 & 16.15 & 21.79 & 6.85 & -4.20  & -4.46 & -5.90 \\
+64 & G8\_S06 & 15.16 & 8.45 & 8.28 & 9.91 & $\dagger$ & $\dagger$  & 1.20 & -2.55 \\
+65 & G9\_R1 & 0.96 & 0.00 & 0.29 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+66 & G9\_R2 & 1.10 & 0.00 & 0.32 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+67 & G9\_R3 & 0.46 & 0.00 & 0.21 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+68 & G9\_R4 & 1.10 & 0.00 & 0.35 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+69 & G9\_R5 & 1.13 & 0.00 & 0.41 & 0.00 & 0.00 & 0.00  & 0.00 & 0.00 \\
+\end{longtable}
+\endgroup
+
+
+Most IP values in Table~\ref{tab:ip69} are positive or zero, with negative values appearing against every compared method,
+indicating that TMA-VAM produced higher IBFS values than others on certain datasets. As shown in Table~\ref{tab:pnz},
+TMA-VAM has 51 positive versus 1 negative IPs against LCM, 26 versus 4 against VAM, 23 versus 9 against TOCM-MT,
+23 versus 4 against BCE, 19 versus 5 against SSM, 14 versus 7 against SAM,
+11 versus 8 against VAM-P, and 4 versus 10 against CSVAM. Thus TMA-VAM
+generates more positive than negative values against every compared method except CSVAM. Problems in which the compared
+method returned an infeasible result (dagger) are not counted.
+
+\begin{table}[H]
+\caption{The Amount of Positive, Negative, and Zero Numbers of Improvement Percentage Between TMA-VAM and Other Methods}\label{tab:pnz}
+\centering\small
+\begin{tabular}{rlccc}
+\toprule
+No. & Method & Positive & Negative & Zero\\
+\midrule
+1 & LCM & 51 & 1 & 17 \\
+2 & VAM & 26 & 4 & 39 \\
+3 & TOCM-MT & 23 & 9 & 37 \\
+4 & BCE & 23 & 4 & 40 \\
+5 & SSM & 19 & 5 & 44 \\
+6 & SAM & 14 & 7 & 47 \\
+7 & VAM-P & 11 & 8 & 50 \\
+8 & CSVAM & 4 & 10 & 55 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+TMA-VAM achieves the optimal solution in 55 of 69 cases, which identifies fourteen underperforming datasets. Table~\ref{tab:under}
+shows the datasets where TMA-VAM underperforms, where other methods succeed in reaching the optimal solution, and where TMA-VAM does not.
+
+\begin{table}[H]
+\caption{Datasets Where TMA-VAM Does Not Reach the Optimal Solution}\label{tab:under}
+\centering\footnotesize
+\begin{tabular}{llrrrp{4.6cm}}
+\toprule
+Case & Size & TMA-VAM Cost & Optimal & Deviation & Methods reaching an optimal solution\\
+\midrule
+G3\_S07 & 3$\times$4 & 326 & 305 & 6.89\% & TOCM-MT, BCE \\
+G4\_N07 & 3$\times$4 & 1,165 & 1,160 & 0.43\% & TOCM-MT \\
+G4\_N10 & 3$\times$4 & 990 & 910 & 8.79\% & TOCM-MT, BCE, CSVAM \\
+G4\_N16 & 3$\times$4 & 1,590 & 1,510 & 5.30\% & SSM, SAM, CSVAM \\
+G5\_N06 & 4$\times$4 & 7,950 & 7,750 & 2.58\% & TOCM-MT, SSM, SAM, VAM-P \\
+G5\_N27 & 5$\times$5 & 60,796 & 59,356 & 2.43\% & TOCM-MT, SSM, SAM \\
+G6\_S04 & 5$\times$7 & 3,195 & 3,125 & 2.24\% & VAM-P \\
+G7\_N03 & 5$\times$5 & 1,103 & 1,102 & 0.09\% & CSVAM \\
+G8\_RBSM4 & 11$\times$12 & 93,339 & 92,212 & 1.22\% & None (all methods fail) \\
+G8\_S01 & 10$\times$10 & 5,994 & 5,067 & 18.29\% & None (all methods fail) \\
+G8\_S02 & 15$\times$15 & 1,095 & 1,080 & 1.39\% & None (all methods fail) \\
+G8\_S03 & 13$\times$13 & 1,041 & 885 & 17.63\% & None (all methods fail) \\
+G8\_S05 & 22$\times$21 & 1,687 & 1,586 & 6.37\% & None (all methods fail) \\
+G8\_S06 & 30$\times$32 & 4,952 & 4,702 & 5.32\% & None (all methods fail) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The fourteen datasets where TMA-VAM does not reach the optimal solution share a common characteristic: nine of them are of size
+$5\times5$ or larger, including six problems of size $10\times10$ or larger (G8\_RBSM4, G8\_S01, G8\_S02, G8\_S03, G8\_S05, and
+G8\_S06), for which none of the compared methods reaches the optimal solution either, suggesting that these configurations
+present a structural challenge to greedy IBFS heuristics in general. A likely reason for the weaker result of TMA-VAM on large
+problems is that the $T$ value is recomputed at every iteration from the active lines only, so a cell that looks cheap at
+one iteration can lead to expensive cells later, and the score $S$ cannot undo an earlier choice. In the other eight
+datasets at least one compared method is optimal (TOCM-MT, BCE, SSM, SAM, VAM-P, or CSVAM), and five of them are $3\times4$
+or $4\times4$ matrices. Despite these limitations, TMA-VAM produces an IBFS that is equal to or better than that of SSM in 63
+of 68 datasets and than that of SAM in 61 of 68 datasets (the datasets with an infeasible result of the compared method are not counted), and it reaches the optimal solution in more datasets than either.
+
+Frequency of the Number of Optimal Cost Solutions (FNOCS) is the number of TP datasets that successfully achieve optimal
+solutions for each matrix size. Thus, the performance of a particular method when applied to different matrix sizes can be
+determined. The results of FNOCS are shown in Table~\ref{tab:fnocs}.
+
+
+\begin{table}[H]
+\caption{Frequency of The Number of The Optimal Cost Solutions}\label{tab:fnocs}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rlcccccccccc}
+\toprule
+No. & Matrix Size & Datasets & LCM & VAM & TOCM-MT & BCE & SSM & SAM & VAM-P & CSVAM & TMA-VAM\\
+\midrule
+1 & 3$\times$2 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+2 & 3$\times$3 & 11 & 3 & 5 & 7 & 5 & 8 & 9 & 10 & 10 & 11 \\
+3 & 3$\times$4 & 24 & 5 & 13 & 19 & 16 & 17 & 17 & 17 & 20 & 20 \\
+4 & 4$\times$3 & 1 & 1 & 0 & 1 & 1 & 0 & 0 & 1 & 1 & 1 \\
+5 & 3$\times$5 & 3 & 0 & 3 & 3 & 3 & 2 & 3 & 3 & 3 & 3 \\
+6 & 4$\times$4 & 5 & 1 & 2 & 3 & 4 & 4 & 3 & 3 & 4 & 4 \\
+7 & 3$\times$6 & 1 & 0 & 0 & 0 & 1 & 1 & 1 & 1 & 1 & 1 \\
+8 & 4$\times$5 & 3 & 1 & 2 & 2 & 3 & 2 & 2 & 1 & 3 & 3 \\
+9 & 4$\times$6 & 2 & 0 & 1 & 1 & 0 & 2 & 2 & 1 & 2 & 2 \\
+10 & 5$\times$5 & 4 & 0 & 2 & 3 & 1 & 1 & 3 & 2 & 3 & 2 \\
+11 & 5$\times$7 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 \\
+12 & 10$\times$10 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+13 & 11$\times$12 & 3 & 2 & 2 & 2 & 2 & 2 & 2 & 2 & 2 & 2 \\
+14 & 13$\times$13 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+15 & 2$\times$94 & 5 & 0 & 5 & 0 & 5 & 5 & 5 & 5 & 5 & 5 \\
+16 & 15$\times$15 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+17 & 22$\times$21 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+18 & 30$\times$32 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}{\footnotesize Each cell gives the number of datasets of that size for which the method reaches the optimal solution.}
+\end{table}
+
+For example, in the second row, there are eleven datasets of $3\times3$ matrix from 69 datasets. TMA-VAM successfully achieved optimal
+solutions on all eleven datasets, a percentage of 100\%, while VAM-P and CSVAM achieved ten each and SAM nine. TMA-VAM solves all
+datasets of eight matrix sizes ($3\times2$, $3\times3$, $4\times3$, $3\times5$, $3\times6$, $4\times5$, $4\times6$, and $2\times94$).
+On $3\times4$, the size with the most datasets (24), TMA-VAM solves 20, equal to CSVAM and above TOCM-MT (19). On $5\times5$ it solves
+2 of 4 datasets, behind TOCM-MT, SAM, and CSVAM (3 of 4 each). For the five largest sizes ($10\times10$, $13\times13$,
+$15\times15$, $22\times21$, and $30\times32$) no method reaches the optimal solution in any dataset. This shows that TMA-VAM is reliable
+on small and medium matrix sizes and on the wide $2\times94$ matrices, but not on large square matrices.
+
+
+The number of iterations of each method is shown in Table~\ref{tab:iter}. This illustrates the number of stepping-stone
+iterations required to improve the IBFS of each method on each dataset until the optimal solution is reached. The IBFS of
+every method was given to the same stepping-stone (MODI) routine \citeref{2}, which improves the allocation until no non-basic
+cell has a negative opportunity cost. The basis is the set of allocated cells, completed with zero-allocation cells to
+$m+n-1$ cells without a loop. In each iteration the cell with the most negative opportunity cost enters (ties: smallest row,
+then smallest column), the loop through the basis is found, $\theta$ units are shifted around the loop, with $\theta$ the
+smallest allocation on the minus cells, and one minus cell with that allocation leaves. An iteration with $\theta>0$ lowers
+the cost (improving), while an iteration with $\theta=0$ only changes the basis (degenerate). The number of iterations is
+written as total (improving). For example, on G1\_P19, the iterations required for LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM-P,
+CSVAM, and TMA-VAM, sequentially are 2 (1), 2 (2), 1 (1), 2 (1), 2 (1), 2 (1), 0 (0), 0 (0), and 0 (0).
+A dagger marks an IBFS that violates a supply or a demand constraint, so that no stepping-stone iteration is counted: BCE on
+G2\_P12, G6\_S04, G8\_S01, and G8\_S02, SSM on G8\_S06, and SAM on G8\_S05 and G8\_S06. Every run ended at the optimal cost of
+the linear program. For every method, the number of problems with a feasible IBFS and no improving iteration equals the number
+of optimal IBFS in Table~\ref{tab:acc69}, which confirms that the count follows the quality of the IBFS.
+
+\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{rlrrrrrrrrr}
+\caption{Number of Stepping-Stone Iterations of Each Method, Written as Total (Improving)}\label{tab:iter}\\
+\toprule
+No. & Name & LCM & VAM & TOCM-MT & BCE & SSM & SAM & VAM-P & CSVAM & TMA-VAM\\
+\midrule
+\endfirsthead
+\toprule
+No. & Name & LCM & VAM & TOCM-MT & BCE & SSM & SAM & VAM-P & CSVAM & TMA-VAM\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+1 & G1\_N01 & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+2 & G1\_N12 & 1 (1) & 0 (0) & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+3 & G1\_N21 & 1 (1) & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+4 & G1\_P07 & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+5 & G1\_P11 & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+6 & G1\_P17 & 3 (3) & 1 (1) & 0 (0) & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+7 & G1\_P18 & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+8 & G1\_P19 & 2 (1) & 2 (2) & 1 (1) & 2 (1) & 2 (1) & 2 (1) & 0 (0) & 0 (0) & 0 (0) \\
+9 & G2\_N02 & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+10 & G2\_N14 & 1 (1) & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+11 & G2\_N15 & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+12 & G2\_N22 & 1 (1) & 0 (0) & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+13 & G2\_N23 & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+14 & G2\_P12 & 1 (1) & 0 (0) & 0 (0) & $\dagger$ & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+15 & G3\_N31 & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+16 & G3\_N33 & 2 (1) & 2 (2) & 0 (0) & 2 (1) & 2 (1) & 2 (1) & 0 (0) & 0 (0) & 0 (0) \\
+17 & G3\_N35 & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+18 & G3\_P02 & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+19 & G3\_P03 & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+20 & G3\_P04 & 0 (0) & 0 (0) & 0 (0) & 2 (2) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+21 & G3\_P09 & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+22 & G3\_P13 & 1 (1) & 0 (0) & 0 (0) & 1 (1) & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) \\
+23 & G3\_P20 & 1 (1) & 0 (0) & 1 (1) & 0 (0) & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) \\
+24 & G3\_S07 & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 1 (1) & 1 (1) & 1 (1) & 1 (1) & 1 (1) \\
+25 & G4\_N07 & 1 (1) & 1 (1) & 0 (0) & 1 (1) & 1 (1) & 1 (1) & 1 (1) & 1 (1) & 1 (1) \\
+26 & G4\_N10 & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 1 (1) & 1 (1) & 1 (1) & 0 (0) & 1 (1) \\
+27 & G4\_N11 & 1 (1) & 1 (1) & 1 (1) & 0 (0) & 1 (1) & 1 (1) & 1 (1) & 1 (1) & 0 (0) \\
+28 & G4\_N16 & 2 (2) & 1 (1) & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 1 (1) \\
+29 & G4\_N17 & 2 (2) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 0 (0) \\
+30 & G4\_N25 & 2 (2) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 0 (0) \\
+31 & G4\_N29 & 2 (2) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+32 & G4\_P01 & 1 (1) & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+33 & G5\_N06 & 2 (2) & 1 (1) & 0 (0) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 1 (1) & 1 (1) \\
+34 & G5\_N13 & 1 (1) & 1 (1) & 2 (2) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+35 & G5\_N18 & 4 (4) & 2 (2) & 0 (0) & 2 (2) & 0 (0) & 2 (2) & 0 (0) & 0 (0) & 0 (0) \\
+36 & G5\_N24 & 4 (4) & 2 (2) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 2 (2) & 0 (0) \\
+37 & G5\_N27 & 4 (4) & 4 (3) & 0 (0) & 3 (3) & 0 (0) & 0 (0) & 2 (2) & 1 (1) & 1 (1) \\
+38 & G5\_N28 & 2 (2) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 2 (2) & 0 (0) & 0 (0) & 0 (0) \\
+39 & G5\_N30 & 1 (1) & 1 (1) & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 1 (1) & 1 (1) & 0 (0) \\
+40 & G6\_N04 & 3 (3) & 0 (0) & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+41 & G6\_N09 & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 0 (0) \\
+42 & G6\_N32 & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 1 (1) & 1 (1) & 1 (1) & 0 (0) & 0 (0) \\
+43 & G6\_N34 & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+44 & G6\_P05 & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+45 & G6\_P10 & 2 (1) & 1 (0) & 0 (0) & 2 (1) & 0 (0) & 1 (0) & 2 (1) & 1 (0) & 1 (0) \\
+46 & G6\_RBSM1 & 2 (2) & 0 (0) & 0 (0) & 1 (1) & 2 (2) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+47 & G6\_RBSM2 & 2 (2) & 0 (0) & 0 (0) & 0 (0) & 2 (2) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+48 & G6\_S04 & 4 (4) & 1 (1) & 4 (3) & $\dagger$ & 3 (3) & 3 (3) & 0 (0) & 1 (1) & 3 (3) \\
+49 & G7\_N03 & 1 (1) & 1 (1) & 1 (1) & 2 (2) & 1 (1) & 1 (1) & 1 (1) & 0 (0) & 1 (1) \\
+50 & G7\_N05 & 2 (2) & 3 (3) & 2 (2) & 0 (0) & 1 (1) & 1 (1) & 2 (2) & 0 (0) & 0 (0) \\
+51 & G7\_N26 & 4 (4) & 0 (0) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 0 (0) \\
+52 & G7\_P06 & 0 (0) & 0 (0) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+53 & G7\_P08 & 1 (1) & 1 (1) & 1 (1) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+54 & G7\_P14 & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+55 & G7\_P15 & 1 (1) & 2 (2) & 1 (1) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) & 0 (0) \\
+56 & G7\_P16 & 1 (0) & 1 (1) & 1 (0) & 1 (0) & 2 (1) & 2 (1) & 1 (0) & 1 (0) & 1 (0) \\
+57 & G8\_RBSM3 & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) \\
+58 & G8\_RBSM4 & 10 (10) & 9 (9) & 5 (5) & 14 (14) & 10 (10) & 5 (5) & 10 (10) & 9 (9) & 5 (5) \\
+59 & G8\_RBSM5 & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) & 9 (0) \\
+60 & G8\_S01 & 6 (6) & 1 (1) & 2 (2) & $\dagger$ & 4 (4) & 4 (4) & 3 (3) & 3 (3) & 7 (7) \\
+61 & G8\_S02 & 16 (10) & 1 (1) & 6 (6) & $\dagger$ & 13 (7) & 8 (4) & 7 (7) & 4 (2) & 2 (2) \\
+62 & G8\_S03 & 5 (4) & 7 (5) & 7 (4) & 8 (5) & 12 (11) & 9 (6) & 1 (1) & 5 (3) & 9 (5) \\
+63 & G8\_S05 & 22 (20) & 12 (11) & 13 (10) & 26 (21) & 20 (13) & $\dagger$ & 8 (7) & 1 (1) & 6 (5) \\
+64 & G8\_S06 & 43 (39) & 31 (25) & 36 (31) & 38 (28) & $\dagger$ & $\dagger$ & 26 (21) & 12 (10) & 15 (13) \\
+65 & G9\_R1 & 32 (26) & 5 (0) & 14 (9) & 5 (0) & 5 (0) & 5 (0) & 5 (0) & 5 (0) & 5 (0) \\
+66 & G9\_R2 & 34 (30) & 3 (0) & 11 (8) & 3 (0) & 3 (0) & 3 (0) & 3 (0) & 3 (0) & 3 (0) \\
+67 & G9\_R3 & 29 (25) & 4 (0) & 12 (8) & 4 (0) & 4 (0) & 4 (0) & 4 (0) & 4 (0) & 4 (0) \\
+68 & G9\_R4 & 34 (30) & 3 (0) & 15 (12) & 3 (0) & 3 (0) & 3 (0) & 3 (0) & 3 (0) & 3 (0) \\
+69 & G9\_R5 & 37 (33) & 3 (0) & 18 (14) & 3 (0) & 3 (0) & 3 (0) & 3 (0) & 3 (0) & 3 (0) \\
+\midrule
+\multicolumn{2}{l}{Total (63 problems)} & 270 (225) & 89 (49) & 118 (77) & 86 (43) & 80 (40) & 70 (27) & 66 (28) & 60 (20) & 59 (17) \\
+\end{longtable}
+\endgroup
+
+As shown in Table~\ref{tab:itertot}, the total number of stepping-stone iterations for each method is displayed over the 63
+datasets for which all nine methods return a feasible IBFS. The results of LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM-P, CSVAM, and
+TMA-VAM, sequentially, are 270, 89, 118, 86, 80, 70, 66, 60, and 59, and the numbers of improving iterations are 225, 49, 77, 43, 40, 27, 28, 20, and 17. With only 59 iterations, TMA-VAM had the lowest number of
+iterations to reach the optimal solution of all datasets, although the margin over CSVAM (60) is small. The improving iterations of TMA-VAM are
+37\% fewer than those of SAM, 58\% fewer than those of SSM, 39\% fewer than those of VAM-P, and 15\% fewer than those of CSVAM.
+Problem by problem, TMA-VAM needs fewer total iterations than SAM in 10 datasets and more in 3, fewer than SSM in 15 and
+more in 4, fewer than VAM-P in 11 and more in 2, and fewer than CSVAM in 4 and more in 4. The degenerate
+iterations (38 to 45 for every method) are similar for all methods because they come from completing the basis with zero cells,
+so the improving iterations are the number that separates the methods. Table~\ref{tab:itertot} is shown in Figure~\ref{fig:iter} to
+illustrate the significance of the difference.
+
+\begin{table}[H]
+\caption{Total Number of Stepping-Stone Iterations of Each Method}\label{tab:itertot}
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Method & Total & Improving & Degenerate\\
+\midrule
+LCM & 270 & 225 & 45 \\
+VAM & 89 & 49 & 40 \\
+TOCM-MT & 118 & 77 & 41 \\
+BCE & 86 & 43 & 43 \\
+SSM & 80 & 40 & 40 \\
+SAM & 70 & 27 & 43 \\
+VAM-P & 66 & 28 & 38 \\
+CSVAM & 60 & 20 & 40 \\
+TMA-VAM & 59 & 17 & 42 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.82\textwidth,height=6.2cm,ymin=0,ymax=320,
+  title={\textit{\textbf{Number of Iterations}}},title style={font=\small},
+  symbolic x coords={LCM,VAM,TOCM-MT,BCE,SSM,SAM,VAM-P,CSVAM,TMA-VAM},xtick=data,
+  x tick label style={font=\scriptsize\bfseries},y tick label style={font=\scriptsize},
+  enlarge x limits=0.07,ymajorgrids=true,grid style={gray!30},
+  nodes near coords,every node near coord/.append style={font=\scriptsize,above},point meta=explicit symbolic]
+\addplot[color=plotblue,mark=*,mark size=1.8pt,thick] coordinates {
+ (LCM,270)[270] (VAM,89)[89] (TOCM-MT,118)[118] (BCE,86)[86] (SSM,80)[80] (SAM,70)[70] (VAM-P,66)[66] (CSVAM,60)[60] (TMA-VAM,59)[59]};
+\end{axis}
+\end{tikzpicture}
+\caption{Total Number of Stepping-Stone Iterations of Each Method}\label{fig:iter}
+\end{figure}
+
+\section{Conclusion}
+This study introduced the TMA-VAM, a new one-pass heuristic for generating the Initial Basic Feasible Solution (IBFS) of the
+balanced Transportation Problem. The core innovation of TMA-VAM is to decide with the Total Opportunity Cost value $T$,
+recomputed at every iteration, instead of the raw transportation cost, to measure the urgency of a line with the mean penalty
+$P=\overline{T}-T_{\min}$ that uses every active cell of the line instead of two cells, and to fill the cell with the smallest
+score $S=T-\mathit{alt}$, which is the cell that would lose most if it were postponed. TMA-VAM also introduces explicit
+tie-breaking rules, which are absent in prior methods. The effectiveness of TMA-VAM was evaluated using 69 balanced datasets
+compiled from journals, the authors' own problems, and synthetic and industrial data. TMA-VAM was benchmarked against eight established
+methods: LCM, VAM, TOCM-MT, BCE, SSM, SAM, VAM Pasangan, and CSVAM. The evaluation employed five complementary metrics: Accuracy
+Percentage (AP), Deviation Percentage (Dv), Improvement Percentage (IP), Frequency of the Number of Optimal Cost Solutions
+(FNOCS), and the Number of stepping-stone iterations (NI).
+
+The results demonstrate that TMA-VAM outperforms most of its predecessors. TMA-VAM reached the optimal solution in 55 of 69
+datasets, attaining an accuracy of 79.71\%, equal to CSVAM and substantially exceeding LCM (20.29\%), VAM (52.17\%), TOCM-MT
+(60.87\%), BCE (60.87\%), SSM (65.22\%), SAM (69.57\%), and VAM Pasangan (69.57\%). The Improvement Percentage analysis shows more
+positive than negative values against every compared method except CSVAM, against which TMA-VAM has 4 positive and 10 negative
+values. TMA-VAM also reached the optimal solution in all datasets of eight matrix sizes ($3\times2$, $3\times3$, $4\times3$,
+$3\times5$, $3\times6$, $4\times5$, $4\times6$, and $2\times94$), and its IBFS recorded the lowest total of stepping-stone
+iterations to the optimum (59, against 270 for LCM and 89 for VAM). TMA-VAM is weaker on large problems, where its average Dv (1.14\%)
+is higher than that of CSVAM (0.42\%) and VAM Pasangan (1.03\%), and no method reaches the optimum in the six problems of size $10\\times10$ or larger.
+Future research should consider the extension of TMA-VAM to unbalanced problems, which are currently handled by a dummy row or
+column of cost 0, the improvement of its performance on large problems, and a measurement of its computation time against the
+compared methods.
+
+\section{Declarations}
+\subsection{Author Contributions}
+% TODO: isi sesuai kontribusi masing-masing penulis
+Conceptualization, K.N.N.; methodology, K.N.N.; software, A.K.; validation, S.M.; formal analysis, D.B.A.; writing---original
+draft preparation, K.N.N.; writing---review and editing, S.M. and D.B.A. All authors have read and agreed to the published
+version of the manuscript.
+
+\subsection{Data Availability Statement}
+The data presented in this study are openly available in \url{https://its.id/m/Lampiran_Dataset_TMA-VAM} (accessed on December 2026).
+
+\subsection{Funding and Acknowledgments}
+% TODO: isi pendanaan jika ada
+Not applicable.
+
+\subsection{Institutional Review Board Statement}
+Not applicable.
+
+\subsection{Informed Consent Statement}
+Not applicable.
+
+\subsection{Conflicts of Interest}
+The authors declare that there is no conflict of interest regarding the publication of this manuscript.
+
+\section{References}
+\begingroup\footnotesize
+\begin{list}{}{\setlength{\leftmargin}{1.0cm}\setlength{\labelwidth}{0.9cm}\setlength{\labelsep}{0.1cm}\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}}
+\item[{[1]}] Rafi, F. S., \& Islam, S. (2020). A Comparative Study of Solving Methods of Transportation Problem in Linear Programming Problem. \textit{Journal of Advances in Mathematics and Computer Science}, 35(5), 45--67. doi:10.9734/jamcs/2020/v35i530281.
+\item[{[2]}] Charnes, A., \& Cooper, W. W. (1954). The Stepping Stone Method of Explaining Linear Programming Calculations in Transportation Problems. \textit{Management Science}, 1(1), 49--69. doi:10.1287/mnsc.1.1.49.
+\item[{[3]}] Reinfeld, N. V., \& Vogel, W. R. (1958). \textit{Mathematical Programming}. Prentice-Hall, Englewood Cliffs, NJ.
+\item[{[4]}] Goyal, S. K. (1984). Improving VAM for unbalanced transportation problems. \textit{Journal of the Operational Research Society}, 35(12), 1113--1114. doi:10.1057/jors.1984.217.
+\item[{[5]}] Kirca, \"{O}., \& \c{S}atir, A. (1990). A heuristic for obtaining an initial solution for the transportation problem. \textit{Journal of the Operational Research Society}, 41(9), 865--871.
+\item[{[6]}] Korukoglu, S., \& Balli, S. (2011). An improved Vogel's approximation method for the transportation problem. \textit{Mathematical and Computational Applications}, 16(2), 370--381. doi:10.3390/mca16020370.
+\item[{[7]}] Juman, Z. A. M. S., \& Hoque, M. A. (2015). An efficient heuristic to obtain a better initial feasible solution to the transportation problem. \textit{Applied Soft Computing}, 34, 813--826. doi:10.1016/j.asoc.2015.05.009.
+\item[{[8]}] Amaliah, B., Fatichah, C., \& Suryani, E. (2019). Total opportunity cost matrix -- Minimal total: A new approach to determine initial basic feasible solution of a transportation problem. \textit{Egyptian Informatics Journal}, 20(2), 131--141. doi:10.1016/j.eij.2019.01.002.
+\item[{[9]}] Amaliah, B., Fatichah, C., \& Suryani, E. (2022). A new heuristic method of finding the initial basic feasible solution to solve the transportation problem. \textit{Journal of King Saud University -- Computer and Information Sciences}, 34(5), 2298--2307. doi:10.1016/j.jksuci.2020.07.007.
+\item[{[10]}] Amaliah, B., Fatichah, C., \& Suryani, E. (2022). A supply selection method for better feasible solution of balanced transportation problem. \textit{Expert Systems with Applications}, 203, 117399. doi:10.1016/j.eswa.2022.117399.
+\item[{[11]}] Amaliah, B., Adillion, I. G., Nuralamsyah, B., Alzamzami, M. N., Dhaifullah, D. D., Basori, A. H., \& Bunyamin, R. F. (2026). Supply Average Method for Finding the Initial Basic Feasible Solution of Transportation Problem. \textit{Emerging Science Journal}, 10(5), 2835--2851. doi:10.28991/ESJ-2026-010-05-012.
+\item[{[12]}] Babu, M. A., Hoque, M. A., \& Uddin, M. S. (2020). A heuristic for obtaining better initial feasible solution to the transportation problem. \textit{Opsearch}, 57(1), 221--245. doi:10.1007/s12597-019-00429-5.
+\item[{[13]}] Karagul, K., \& Sahin, Y. (2020). A novel approximation method to obtain initial basic feasible solution of transportation problem. \textit{Journal of King Saud University -- Engineering Sciences}, 32(3), 211--218. doi:10.1016/j.jksues.2019.03.003.
+\item[{[14]}] Wireko, F. A., Mensah, I. D. K., Aborhey, E. N. A., Appiah, S. A., Sebil, C., \& Ackora-Prah, J. (2025). The maximum range method for finding initial basic feasible solution for transportation problems. \textit{Results in Control and Optimization}, 19, 100551. doi:10.1016/j.rico.2025.100551.
+\item[{[15]}] Boah, D. K., Fiele, S. A., \& Etwire, C. J. (2026). A New Algorithm for Finding Initial Basic Feasible Solutions of Transportation Problems. \textit{AppliedMath}, 6(4), 58. doi:10.3390/appliedmath6040058.
+\item[{[16]}] Bertsekas, D. P., Tsitsiklis, J. N., \& Wu, C. (1997). Rollout algorithms for combinatorial optimization. \textit{Journal of Heuristics}, 3(3), 245--262.
+\item[{[17]}] Taqy, R. A. F., Fernanda, A. P., Akmal, M. H., Athariq, K. M., \& Rachman, M. R. A. (2026). \textit{VAM Pasangan: Perbandingan Metode Solusi Awal Masalah Transportasi}. Source code, Operations Research course project (Group 2), Institut Teknologi Sepuluh Nopember, Surabaya.
+\item[{[18]}] Tanuwijaya, R., Alfrianto, A. A., Ismono, J. F. N., \& Dewi, S. A. (2026). \textit{CSVAM: Capacity-Sensitive Vogel's Approximation Method}. Source code, Operations Research course project (Group 9), Institut Teknologi Sepuluh Nopember, Surabaya.
+\end{list}
+\endgroup
+
+\end{document}

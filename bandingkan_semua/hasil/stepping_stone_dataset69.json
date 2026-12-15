@@ -1,0 +1,5218 @@
+[
+ {
+  "name": "G1_N01",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 5600,
+   "opt_ss": 5600
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 5600,
+   "opt_ss": 5600
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 5600,
+   "opt_ss": 5600
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 5600,
+   "opt_ss": 5600
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 5600,
+   "opt_ss": 5600
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 5600,
+   "opt_ss": 5600
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 5600,
+   "opt_ss": 5600
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 5600,
+   "opt_ss": 5600
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 5600,
+   "opt_ss": 5600
+  },
+  "opt": 5600
+ },
+ {
+  "name": "G1_N12",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 433,
+   "opt_ss": 425
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 425,
+   "opt_ss": 425
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 439,
+   "opt_ss": 425
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 439,
+   "opt_ss": 425
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 425,
+   "opt_ss": 425
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 425,
+   "opt_ss": 425
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 425,
+   "opt_ss": 425
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 425,
+   "opt_ss": 425
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 425,
+   "opt_ss": 425
+  },
+  "opt": 425
+ },
+ {
+  "name": "G1_N21",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 4329,
+   "opt_ss": 4205
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4205,
+   "opt_ss": 4205
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4205,
+   "opt_ss": 4205
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 4429,
+   "opt_ss": 4205
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4205,
+   "opt_ss": 4205
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4205,
+   "opt_ss": 4205
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4205,
+   "opt_ss": 4205
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4205,
+   "opt_ss": 4205
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4205,
+   "opt_ss": 4205
+  },
+  "opt": 4205
+ },
+ {
+  "name": "G1_P07",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 319,
+   "opt_ss": 291
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 327,
+   "opt_ss": 291
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 291,
+   "opt_ss": 291
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 291,
+   "opt_ss": 291
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 291,
+   "opt_ss": 291
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 291,
+   "opt_ss": 291
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 291,
+   "opt_ss": 291
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 291,
+   "opt_ss": 291
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 291,
+   "opt_ss": 291
+  },
+  "opt": 291
+ },
+ {
+  "name": "G1_P11",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 600,
+   "opt_ss": 600
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 600,
+   "opt_ss": 600
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 600,
+   "opt_ss": 600
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 600,
+   "opt_ss": 600
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 600,
+   "opt_ss": 600
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 600,
+   "opt_ss": 600
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 600,
+   "opt_ss": 600
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 600,
+   "opt_ss": 600
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 600,
+   "opt_ss": 600
+  },
+  "opt": 600
+ },
+ {
+  "name": "G1_P17",
+  "LCM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 3,
+   "deg": 0,
+   "ibfs": 605,
+   "opt_ss": 475
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 490,
+   "opt_ss": 475
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 475,
+   "opt_ss": 475
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 490,
+   "opt_ss": 475
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 490,
+   "opt_ss": 475
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 475,
+   "opt_ss": 475
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 475,
+   "opt_ss": 475
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 475,
+   "opt_ss": 475
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 475,
+   "opt_ss": 475
+  },
+  "opt": 475
+ },
+ {
+  "name": "G1_P18",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 555,
+   "opt_ss": 555
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 555,
+   "opt_ss": 555
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 555,
+   "opt_ss": 555
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 555,
+   "opt_ss": 555
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 555,
+   "opt_ss": 555
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 555,
+   "opt_ss": 555
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 555,
+   "opt_ss": 555
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 555,
+   "opt_ss": 555
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 555,
+   "opt_ss": 555
+  },
+  "opt": 555
+ },
+ {
+  "name": "G1_P19",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 1450,
+   "opt_ss": 1390
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 1500,
+   "opt_ss": 1390
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1440,
+   "opt_ss": 1390
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 1450,
+   "opt_ss": 1390
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 1450,
+   "opt_ss": 1390
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 1450,
+   "opt_ss": 1390
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1390,
+   "opt_ss": 1390
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1390,
+   "opt_ss": 1390
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1390,
+   "opt_ss": 1390
+  },
+  "opt": 1390
+ },
+ {
+  "name": "G2_N02",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 28,
+   "opt_ss": 28
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 28,
+   "opt_ss": 28
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 28,
+   "opt_ss": 28
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 28,
+   "opt_ss": 28
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 28,
+   "opt_ss": 28
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 28,
+   "opt_ss": 28
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 28,
+   "opt_ss": 28
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 28,
+   "opt_ss": 28
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 28,
+   "opt_ss": 28
+  },
+  "opt": 28
+ },
+ {
+  "name": "G2_N14",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 960,
+   "opt_ss": 920
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 960,
+   "opt_ss": 920
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 930,
+   "opt_ss": 920
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 920,
+   "opt_ss": 920
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 920,
+   "opt_ss": 920
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 920,
+   "opt_ss": 920
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 920,
+   "opt_ss": 920
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 920,
+   "opt_ss": 920
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 920,
+   "opt_ss": 920
+  },
+  "opt": 920
+ },
+ {
+  "name": "G2_N15",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 156,
+   "opt_ss": 156
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 156,
+   "opt_ss": 156
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 156,
+   "opt_ss": 156
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 156,
+   "opt_ss": 156
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 156,
+   "opt_ss": 156
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 156,
+   "opt_ss": 156
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 156,
+   "opt_ss": 156
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 156,
+   "opt_ss": 156
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 156,
+   "opt_ss": 156
+  },
+  "opt": 156
+ },
+ {
+  "name": "G2_N22",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 12825,
+   "opt_ss": 12075
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 12075,
+   "opt_ss": 12075
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 12200,
+   "opt_ss": 12075
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 12700,
+   "opt_ss": 12075
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 12075,
+   "opt_ss": 12075
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 12075,
+   "opt_ss": 12075
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 12075,
+   "opt_ss": 12075
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 12075,
+   "opt_ss": 12075
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 12075,
+   "opt_ss": 12075
+  },
+  "opt": 12075
+ },
+ {
+  "name": "G2_N23",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 23,
+   "opt_ss": 23
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 23,
+   "opt_ss": 23
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 23,
+   "opt_ss": 23
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 23,
+   "opt_ss": 23
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 23,
+   "opt_ss": 23
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 23,
+   "opt_ss": 23
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 23,
+   "opt_ss": 23
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 23,
+   "opt_ss": 23
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 23,
+   "opt_ss": 23
+  },
+  "opt": 23
+ },
+ {
+  "name": "G2_P12",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 200,
+   "opt_ss": 180
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 180,
+   "opt_ss": 180
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 180,
+   "opt_ss": 180
+  },
+  "BCE": {
+   "status": "INFEASIBLE",
+   "ibfs": 160
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 180,
+   "opt_ss": 180
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 180,
+   "opt_ss": 180
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 180,
+   "opt_ss": 180
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 180,
+   "opt_ss": 180
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 180,
+   "opt_ss": 180
+  },
+  "opt": 180
+ },
+ {
+  "name": "G3_N31",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1480,
+   "opt_ss": 1480
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1480,
+   "opt_ss": 1480
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1480,
+   "opt_ss": 1480
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1480,
+   "opt_ss": 1480
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1480,
+   "opt_ss": 1480
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1480,
+   "opt_ss": 1480
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1480,
+   "opt_ss": 1480
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1480,
+   "opt_ss": 1480
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1480,
+   "opt_ss": 1480
+  },
+  "opt": 1480
+ },
+ {
+  "name": "G3_N33",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 1310,
+   "opt_ss": 1250
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 1430,
+   "opt_ss": 1250
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1250,
+   "opt_ss": 1250
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 1310,
+   "opt_ss": 1250
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 1310,
+   "opt_ss": 1250
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 1310,
+   "opt_ss": 1250
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1250,
+   "opt_ss": 1250
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1250,
+   "opt_ss": 1250
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1250,
+   "opt_ss": 1250
+  },
+  "opt": 1250
+ },
+ {
+  "name": "G3_N35",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 320,
+   "opt_ss": 280
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 320,
+   "opt_ss": 280
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 280,
+   "opt_ss": 280
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 280,
+   "opt_ss": 280
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 280,
+   "opt_ss": 280
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 280,
+   "opt_ss": 280
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 280,
+   "opt_ss": 280
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 280,
+   "opt_ss": 280
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 280,
+   "opt_ss": 280
+  },
+  "opt": 280
+ },
+ {
+  "name": "G3_P02",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 2900,
+   "opt_ss": 2850
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2850,
+   "opt_ss": 2850
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2850,
+   "opt_ss": 2850
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2850,
+   "opt_ss": 2850
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 2900,
+   "opt_ss": 2850
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2850,
+   "opt_ss": 2850
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2850,
+   "opt_ss": 2850
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2850,
+   "opt_ss": 2850
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2850,
+   "opt_ss": 2850
+  },
+  "opt": 2850
+ },
+ {
+  "name": "G3_P03",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 150,
+   "opt_ss": 149
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 149,
+   "opt_ss": 149
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 149,
+   "opt_ss": 149
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 149,
+   "opt_ss": 149
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 149,
+   "opt_ss": 149
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 149,
+   "opt_ss": 149
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 149,
+   "opt_ss": 149
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 149,
+   "opt_ss": 149
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 149,
+   "opt_ss": 149
+  },
+  "opt": 149
+ },
+ {
+  "name": "G3_P04",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 450,
+   "opt_ss": 450
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 450,
+   "opt_ss": 450
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 450,
+   "opt_ss": 450
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 590,
+   "opt_ss": 450
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 450,
+   "opt_ss": 450
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 450,
+   "opt_ss": 450
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 450,
+   "opt_ss": 450
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 450,
+   "opt_ss": 450
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 450,
+   "opt_ss": 450
+  },
+  "opt": 450
+ },
+ {
+  "name": "G3_P09",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 845,
+   "opt_ss": 845
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 845,
+   "opt_ss": 845
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 845,
+   "opt_ss": 845
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 845,
+   "opt_ss": 845
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 845,
+   "opt_ss": 845
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 845,
+   "opt_ss": 845
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 845,
+   "opt_ss": 845
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 845,
+   "opt_ss": 845
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 845,
+   "opt_ss": 845
+  },
+  "opt": 845
+ },
+ {
+  "name": "G3_P13",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3450,
+   "opt_ss": 3210
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3210,
+   "opt_ss": 3210
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3210,
+   "opt_ss": 3210
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3450,
+   "opt_ss": 3210
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3450,
+   "opt_ss": 3210
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3450,
+   "opt_ss": 3210
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3210,
+   "opt_ss": 3210
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3210,
+   "opt_ss": 3210
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3210,
+   "opt_ss": 3210
+  },
+  "opt": 3210
+ },
+ {
+  "name": "G3_P20",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3620,
+   "opt_ss": 3320
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3320,
+   "opt_ss": 3320
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3620,
+   "opt_ss": 3320
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3320,
+   "opt_ss": 3320
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3500,
+   "opt_ss": 3320
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3500,
+   "opt_ss": 3320
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3320,
+   "opt_ss": 3320
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3320,
+   "opt_ss": 3320
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3320,
+   "opt_ss": 3320
+  },
+  "opt": 3320
+ },
+ {
+  "name": "G3_S07",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 326,
+   "opt_ss": 305
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 326,
+   "opt_ss": 305
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 305,
+   "opt_ss": 305
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 305,
+   "opt_ss": 305
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 326,
+   "opt_ss": 305
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 326,
+   "opt_ss": 305
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 326,
+   "opt_ss": 305
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 326,
+   "opt_ss": 305
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 326,
+   "opt_ss": 305
+  },
+  "opt": 305
+ },
+ {
+  "name": "G4_N07",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1165,
+   "opt_ss": 1160
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1220,
+   "opt_ss": 1160
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1160,
+   "opt_ss": 1160
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1170,
+   "opt_ss": 1160
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1165,
+   "opt_ss": 1160
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1165,
+   "opt_ss": 1160
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1165,
+   "opt_ss": 1160
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1165,
+   "opt_ss": 1160
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1165,
+   "opt_ss": 1160
+  },
+  "opt": 1160
+ },
+ {
+  "name": "G4_N10",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 990,
+   "opt_ss": 910
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 990,
+   "opt_ss": 910
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 910,
+   "opt_ss": 910
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 910,
+   "opt_ss": 910
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 960,
+   "opt_ss": 910
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 960,
+   "opt_ss": 910
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 910,
+   "opt_ss": 910
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 960,
+   "opt_ss": 910
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 990,
+   "opt_ss": 910
+  },
+  "opt": 910
+ },
+ {
+  "name": "G4_N11",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 2980,
+   "opt_ss": 2460
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 2980,
+   "opt_ss": 2460
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 2500,
+   "opt_ss": 2460
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2460,
+   "opt_ss": 2460
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 2500,
+   "opt_ss": 2460
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 2500,
+   "opt_ss": 2460
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 2500,
+   "opt_ss": 2460
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 2500,
+   "opt_ss": 2460
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2460,
+   "opt_ss": 2460
+  },
+  "opt": 2460
+ },
+ {
+  "name": "G4_N16",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 1650,
+   "opt_ss": 1510
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1590,
+   "opt_ss": 1510
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1530,
+   "opt_ss": 1510
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1530,
+   "opt_ss": 1510
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1510,
+   "opt_ss": 1510
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1510,
+   "opt_ss": 1510
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1510,
+   "opt_ss": 1510
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1590,
+   "opt_ss": 1510
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1590,
+   "opt_ss": 1510
+  },
+  "opt": 1510
+ },
+ {
+  "name": "G4_N17",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 814,
+   "opt_ss": 743
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 779,
+   "opt_ss": 743
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 743,
+   "opt_ss": 743
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 743,
+   "opt_ss": 743
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 743,
+   "opt_ss": 743
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 743,
+   "opt_ss": 743
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 743,
+   "opt_ss": 743
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 779,
+   "opt_ss": 743
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 743,
+   "opt_ss": 743
+  },
+  "opt": 743
+ },
+ {
+  "name": "G4_N25",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 894,
+   "opt_ss": 809
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 849,
+   "opt_ss": 809
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 809,
+   "opt_ss": 809
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 809,
+   "opt_ss": 809
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 809,
+   "opt_ss": 809
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 809,
+   "opt_ss": 809
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 809,
+   "opt_ss": 809
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 849,
+   "opt_ss": 809
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 809,
+   "opt_ss": 809
+  },
+  "opt": 809
+ },
+ {
+  "name": "G4_N29",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 4504,
+   "opt_ss": 3857
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3857,
+   "opt_ss": 3857
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3857,
+   "opt_ss": 3857
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3857,
+   "opt_ss": 3857
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3857,
+   "opt_ss": 3857
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3857,
+   "opt_ss": 3857
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3857,
+   "opt_ss": 3857
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3857,
+   "opt_ss": 3857
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3857,
+   "opt_ss": 3857
+  },
+  "opt": 3857
+ },
+ {
+  "name": "G4_P01",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 615,
+   "opt_ss": 605
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 605,
+   "opt_ss": 605
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 605,
+   "opt_ss": 605
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 615,
+   "opt_ss": 605
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 605,
+   "opt_ss": 605
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 605,
+   "opt_ss": 605
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 605,
+   "opt_ss": 605
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 605,
+   "opt_ss": 605
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 605,
+   "opt_ss": 605
+  },
+  "opt": 605
+ },
+ {
+  "name": "G5_N06",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 8800,
+   "opt_ss": 7750
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 8350,
+   "opt_ss": 7750
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 7750,
+   "opt_ss": 7750
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 8350,
+   "opt_ss": 7750
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 7750,
+   "opt_ss": 7750
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 7750,
+   "opt_ss": 7750
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 7950,
+   "opt_ss": 7750
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 7750,
+   "opt_ss": 7750
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 7950,
+   "opt_ss": 7750
+  },
+  "opt": 7750
+ },
+ {
+  "name": "G5_N13",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 4550,
+   "opt_ss": 4525
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 5125,
+   "opt_ss": 4525
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 5225,
+   "opt_ss": 4525
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4525,
+   "opt_ss": 4525
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4525,
+   "opt_ss": 4525
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4525,
+   "opt_ss": 4525
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4525,
+   "opt_ss": 4525
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4525,
+   "opt_ss": 4525
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 4525,
+   "opt_ss": 4525
+  },
+  "opt": 4525
+ },
+ {
+  "name": "G5_N18",
+  "LCM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 4,
+   "deg": 0,
+   "ibfs": 1885,
+   "opt_ss": 1650
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 1745,
+   "opt_ss": 1650
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1650,
+   "opt_ss": 1650
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 1695,
+   "opt_ss": 1650
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1650,
+   "opt_ss": 1650
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 1695,
+   "opt_ss": 1650
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1650,
+   "opt_ss": 1650
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1650,
+   "opt_ss": 1650
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1650,
+   "opt_ss": 1650
+  },
+  "opt": 1650
+ },
+ {
+  "name": "G5_N24",
+  "LCM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 4,
+   "deg": 0,
+   "ibfs": 3670,
+   "opt_ss": 3460
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 3520,
+   "opt_ss": 3460
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3460,
+   "opt_ss": 3460
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3460,
+   "opt_ss": 3460
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3460,
+   "opt_ss": 3460
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3460,
+   "opt_ss": 3460
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 3520,
+   "opt_ss": 3460
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3460,
+   "opt_ss": 3460
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3460,
+   "opt_ss": 3460
+  },
+  "opt": 3460
+ },
+ {
+  "name": "G5_N27",
+  "LCM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 4,
+   "deg": 0,
+   "ibfs": 72174,
+   "opt_ss": 59356
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 3,
+   "deg": 1,
+   "ibfs": 68804,
+   "opt_ss": 59356
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 59356,
+   "opt_ss": 59356
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 3,
+   "deg": 0,
+   "ibfs": 64499,
+   "opt_ss": 59356
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 59356,
+   "opt_ss": 59356
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 59356,
+   "opt_ss": 59356
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 59812,
+   "opt_ss": 59356
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 60748,
+   "opt_ss": 59356
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 60796,
+   "opt_ss": 59356
+  },
+  "opt": 59356
+ },
+ {
+  "name": "G5_N28",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 2330,
+   "opt_ss": 2090
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2090,
+   "opt_ss": 2090
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2090,
+   "opt_ss": 2090
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2090,
+   "opt_ss": 2090
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2090,
+   "opt_ss": 2090
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 2540,
+   "opt_ss": 2090
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2090,
+   "opt_ss": 2090
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2090,
+   "opt_ss": 2090
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 2090,
+   "opt_ss": 2090
+  },
+  "opt": 2090
+ },
+ {
+  "name": "G5_N30",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 473,
+   "opt_ss": 465
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 473,
+   "opt_ss": 465
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 475,
+   "opt_ss": 465
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 475,
+   "opt_ss": 465
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 465,
+   "opt_ss": 465
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 465,
+   "opt_ss": 465
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 475,
+   "opt_ss": 465
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 475,
+   "opt_ss": 465
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 465,
+   "opt_ss": 465
+  },
+  "opt": 465
+ },
+ {
+  "name": "G6_N04",
+  "LCM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 3,
+   "deg": 0,
+   "ibfs": 1825,
+   "opt_ss": 1580
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1580,
+   "opt_ss": 1580
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1580,
+   "opt_ss": 1580
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1580,
+   "opt_ss": 1580
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1625,
+   "opt_ss": 1580
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1580,
+   "opt_ss": 1580
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1580,
+   "opt_ss": 1580
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1580,
+   "opt_ss": 1580
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1580,
+   "opt_ss": 1580
+  },
+  "opt": 1580
+ },
+ {
+  "name": "G6_N09",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 129,
+   "opt_ss": 111
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 114,
+   "opt_ss": 111
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 111,
+   "opt_ss": 111
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 111,
+   "opt_ss": 111
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 111,
+   "opt_ss": 111
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 111,
+   "opt_ss": 111
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 111,
+   "opt_ss": 111
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 114,
+   "opt_ss": 111
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 111,
+   "opt_ss": 111
+  },
+  "opt": 111
+ },
+ {
+  "name": "G6_N32",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1820,
+   "opt_ss": 1780
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1820,
+   "opt_ss": 1780
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1780,
+   "opt_ss": 1780
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1780,
+   "opt_ss": 1780
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1820,
+   "opt_ss": 1780
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1820,
+   "opt_ss": 1780
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1780,
+   "opt_ss": 1780
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1820,
+   "opt_ss": 1780
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1780,
+   "opt_ss": 1780
+  },
+  "opt": 1780
+ },
+ {
+  "name": "G6_N34",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 510,
+   "opt_ss": 510
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 510,
+   "opt_ss": 510
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 510,
+   "opt_ss": 510
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 510,
+   "opt_ss": 510
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 510,
+   "opt_ss": 510
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 510,
+   "opt_ss": 510
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 510,
+   "opt_ss": 510
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 510,
+   "opt_ss": 510
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 510,
+   "opt_ss": 510
+  },
+  "opt": 510
+ },
+ {
+  "name": "G6_P05",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 295,
+   "opt_ss": 290
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 290,
+   "opt_ss": 290
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 290,
+   "opt_ss": 290
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 290,
+   "opt_ss": 290
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 290,
+   "opt_ss": 290
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 290,
+   "opt_ss": 290
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 290,
+   "opt_ss": 290
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 290,
+   "opt_ss": 290
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 290,
+   "opt_ss": 290
+  },
+  "opt": 290
+ },
+ {
+  "name": "G6_P10",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 214,
+   "opt_ss": 212
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 212,
+   "opt_ss": 212
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 212,
+   "opt_ss": 212
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 214,
+   "opt_ss": 212
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 212,
+   "opt_ss": 212
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 212,
+   "opt_ss": 212
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 212,
+   "opt_ss": 212
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 220,
+   "opt_ss": 212
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 212,
+   "opt_ss": 212
+  },
+  "opt": 212
+ },
+ {
+  "name": "G6_RBSM1",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 19260,
+   "opt_ss": 18855
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 18855,
+   "opt_ss": 18855
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 18855,
+   "opt_ss": 18855
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 19035,
+   "opt_ss": 18855
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 20925,
+   "opt_ss": 18855
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 18855,
+   "opt_ss": 18855
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 18855,
+   "opt_ss": 18855
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 18855,
+   "opt_ss": 18855
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 18855,
+   "opt_ss": 18855
+  },
+  "opt": 18855
+ },
+ {
+  "name": "G6_RBSM2",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 156000,
+   "opt_ss": 153500
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 153500,
+   "opt_ss": 153500
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 153500,
+   "opt_ss": 153500
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 153500,
+   "opt_ss": 153500
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 176500,
+   "opt_ss": 153500
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 153500,
+   "opt_ss": 153500
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 153500,
+   "opt_ss": 153500
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 153500,
+   "opt_ss": 153500
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 153500,
+   "opt_ss": 153500
+  },
+  "opt": 153500
+ },
+ {
+  "name": "G6_S04",
+  "LCM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 4,
+   "deg": 0,
+   "ibfs": 3245,
+   "opt_ss": 3125
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3150,
+   "opt_ss": 3125
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 3,
+   "deg": 1,
+   "ibfs": 3230,
+   "opt_ss": 3125
+  },
+  "BCE": {
+   "status": "INFEASIBLE",
+   "ibfs": 3140
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 3,
+   "deg": 0,
+   "ibfs": 3285,
+   "opt_ss": 3125
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 3,
+   "deg": 0,
+   "ibfs": 3285,
+   "opt_ss": 3125
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 3185,
+   "opt_ss": 3125
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 3125,
+   "opt_ss": 3125
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 3,
+   "deg": 0,
+   "ibfs": 3195,
+   "opt_ss": 3125
+  },
+  "opt": 3125
+ },
+ {
+  "name": "G7_N03",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1123,
+   "opt_ss": 1102
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1104,
+   "opt_ss": 1102
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1127,
+   "opt_ss": 1102
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 1137,
+   "opt_ss": 1102
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1134,
+   "opt_ss": 1102
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1134,
+   "opt_ss": 1102
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 1102,
+   "opt_ss": 1102
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1103,
+   "opt_ss": 1102
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1103,
+   "opt_ss": 1102
+  },
+  "opt": 1102
+ },
+ {
+  "name": "G7_N05",
+  "LCM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 435,
+   "opt_ss": 410
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 3,
+   "deg": 0,
+   "ibfs": 470,
+   "opt_ss": 410
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 435,
+   "opt_ss": 410
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 410,
+   "opt_ss": 410
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 430,
+   "opt_ss": 410
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 430,
+   "opt_ss": 410
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 410,
+   "opt_ss": 410
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 435,
+   "opt_ss": 410
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 410,
+   "opt_ss": 410
+  },
+  "opt": 410
+ },
+ {
+  "name": "G7_N26",
+  "LCM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 4,
+   "deg": 0,
+   "ibfs": 748,
+   "opt_ss": 490
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 490,
+   "opt_ss": 490
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 508,
+   "opt_ss": 490
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 490,
+   "opt_ss": 490
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 490,
+   "opt_ss": 490
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 490,
+   "opt_ss": 490
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 490,
+   "opt_ss": 490
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 502,
+   "opt_ss": 490
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 490,
+   "opt_ss": 490
+  },
+  "opt": 490
+ },
+ {
+  "name": "G7_P06",
+  "LCM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 49,
+   "opt_ss": 49
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 49,
+   "opt_ss": 49
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 53,
+   "opt_ss": 49
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 49,
+   "opt_ss": 49
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 49,
+   "opt_ss": 49
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 49,
+   "opt_ss": 49
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 49,
+   "opt_ss": 49
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 49,
+   "opt_ss": 49
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 49,
+   "opt_ss": 49
+  },
+  "opt": 49
+ },
+ {
+  "name": "G7_P08",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 10750,
+   "opt_ss": 10625
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 11000,
+   "opt_ss": 10625
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 10750,
+   "opt_ss": 10625
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 10850,
+   "opt_ss": 10625
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10625,
+   "opt_ss": 10625
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10625,
+   "opt_ss": 10625
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10625,
+   "opt_ss": 10625
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10625,
+   "opt_ss": 10625
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10625,
+   "opt_ss": 10625
+  },
+  "opt": 10625
+ },
+ {
+  "name": "G7_P14",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 176,
+   "opt_ss": 175
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 175,
+   "opt_ss": 175
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 175,
+   "opt_ss": 175
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 175,
+   "opt_ss": 175
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 175,
+   "opt_ss": 175
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 175,
+   "opt_ss": 175
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 175,
+   "opt_ss": 175
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 175,
+   "opt_ss": 175
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 175,
+   "opt_ss": 175
+  },
+  "opt": 175
+ },
+ {
+  "name": "G7_P15",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 10930,
+   "opt_ss": 10830
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 12810,
+   "opt_ss": 10830
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 12810,
+   "opt_ss": 10830
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10830,
+   "opt_ss": 10830
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10830,
+   "opt_ss": 10830
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10830,
+   "opt_ss": 10830
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10830,
+   "opt_ss": 10830
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10830,
+   "opt_ss": 10830
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 0,
+   "imp": 0,
+   "deg": 0,
+   "ibfs": 10830,
+   "opt_ss": 10830
+  },
+  "opt": 10830
+ },
+ {
+  "name": "G7_P16",
+  "LCM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 325,
+   "opt_ss": 325
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 340,
+   "opt_ss": 325
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 325,
+   "opt_ss": 325
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 325,
+   "opt_ss": 325
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 355,
+   "opt_ss": 325
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 1,
+   "deg": 1,
+   "ibfs": 355,
+   "opt_ss": 325
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 325,
+   "opt_ss": 325
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 325,
+   "opt_ss": 325
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 0,
+   "deg": 1,
+   "ibfs": 325,
+   "opt_ss": 325
+  },
+  "opt": 325
+ },
+ {
+  "name": "G8_RBSM3",
+  "LCM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 1044180,
+   "opt_ss": 1044180
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 1044180,
+   "opt_ss": 1044180
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 1044180,
+   "opt_ss": 1044180
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 1044180,
+   "opt_ss": 1044180
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 1044180,
+   "opt_ss": 1044180
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 1044180,
+   "opt_ss": 1044180
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 1044180,
+   "opt_ss": 1044180
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 1044180,
+   "opt_ss": 1044180
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 1044180,
+   "opt_ss": 1044180
+  },
+  "opt": 1044180
+ },
+ {
+  "name": "G8_RBSM4",
+  "LCM": {
+   "status": "OK",
+   "piv": 10,
+   "imp": 10,
+   "deg": 0,
+   "ibfs": 93966,
+   "opt_ss": 92212
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 9,
+   "deg": 0,
+   "ibfs": 93351,
+   "opt_ss": 92212
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 5,
+   "deg": 0,
+   "ibfs": 92431,
+   "opt_ss": 92212
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 14,
+   "imp": 14,
+   "deg": 0,
+   "ibfs": 94264,
+   "opt_ss": 92212
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 10,
+   "imp": 10,
+   "deg": 0,
+   "ibfs": 95301,
+   "opt_ss": 92212
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 5,
+   "deg": 0,
+   "ibfs": 94263,
+   "opt_ss": 92212
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 9,
+   "deg": 0,
+   "ibfs": 93349,
+   "opt_ss": 92212
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 10,
+   "imp": 10,
+   "deg": 0,
+   "ibfs": 93065,
+   "opt_ss": 92212
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 5,
+   "deg": 0,
+   "ibfs": 93339,
+   "opt_ss": 92212
+  },
+  "opt": 92212
+ },
+ {
+  "name": "G8_RBSM5",
+  "LCM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 116020,
+   "opt_ss": 116020
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 116020,
+   "opt_ss": 116020
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 116020,
+   "opt_ss": 116020
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 116020,
+   "opt_ss": 116020
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 116020,
+   "opt_ss": 116020
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 116020,
+   "opt_ss": 116020
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 116020,
+   "opt_ss": 116020
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 116020,
+   "opt_ss": 116020
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 0,
+   "deg": 9,
+   "ibfs": 116020,
+   "opt_ss": 116020
+  },
+  "opt": 116020
+ },
+ {
+  "name": "G8_S01",
+  "LCM": {
+   "status": "OK",
+   "piv": 6,
+   "imp": 6,
+   "deg": 0,
+   "ibfs": 6421,
+   "opt_ss": 5067
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 5148,
+   "opt_ss": 5067
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 5129,
+   "opt_ss": 5067
+  },
+  "BCE": {
+   "status": "INFEASIBLE",
+   "ibfs": 4981
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 4,
+   "deg": 0,
+   "ibfs": 5420,
+   "opt_ss": 5067
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 4,
+   "deg": 0,
+   "ibfs": 5420,
+   "opt_ss": 5067
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 3,
+   "deg": 0,
+   "ibfs": 5187,
+   "opt_ss": 5067
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 3,
+   "deg": 0,
+   "ibfs": 5215,
+   "opt_ss": 5067
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 7,
+   "imp": 7,
+   "deg": 0,
+   "ibfs": 5994,
+   "opt_ss": 5067
+  },
+  "opt": 5067
+ },
+ {
+  "name": "G8_S02",
+  "LCM": {
+   "status": "OK",
+   "piv": 16,
+   "imp": 10,
+   "deg": 6,
+   "ibfs": 1215,
+   "opt_ss": 1080
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1089,
+   "opt_ss": 1080
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 6,
+   "imp": 6,
+   "deg": 0,
+   "ibfs": 1125,
+   "opt_ss": 1080
+  },
+  "BCE": {
+   "status": "INFEASIBLE",
+   "ibfs": 1179
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 13,
+   "imp": 7,
+   "deg": 6,
+   "ibfs": 1266,
+   "opt_ss": 1080
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 8,
+   "imp": 4,
+   "deg": 4,
+   "ibfs": 1194,
+   "opt_ss": 1080
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 2,
+   "deg": 2,
+   "ibfs": 1086,
+   "opt_ss": 1080
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 7,
+   "imp": 7,
+   "deg": 0,
+   "ibfs": 1152,
+   "opt_ss": 1080
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 2,
+   "imp": 2,
+   "deg": 0,
+   "ibfs": 1095,
+   "opt_ss": 1080
+  },
+  "opt": 1080
+ },
+ {
+  "name": "G8_S03",
+  "LCM": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 4,
+   "deg": 1,
+   "ibfs": 966,
+   "opt_ss": 885
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 7,
+   "imp": 5,
+   "deg": 2,
+   "ibfs": 948,
+   "opt_ss": 885
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 7,
+   "imp": 4,
+   "deg": 3,
+   "ibfs": 1020,
+   "opt_ss": 885
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 8,
+   "imp": 5,
+   "deg": 3,
+   "ibfs": 1104,
+   "opt_ss": 885
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 12,
+   "imp": 11,
+   "deg": 1,
+   "ibfs": 1089,
+   "opt_ss": 885
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 6,
+   "deg": 3,
+   "ibfs": 1020,
+   "opt_ss": 885
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 3,
+   "deg": 2,
+   "ibfs": 918,
+   "opt_ss": 885
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 891,
+   "opt_ss": 885
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 9,
+   "imp": 5,
+   "deg": 4,
+   "ibfs": 1041,
+   "opt_ss": 885
+  },
+  "opt": 885
+ },
+ {
+  "name": "G8_S05",
+  "LCM": {
+   "status": "OK",
+   "piv": 22,
+   "imp": 20,
+   "deg": 2,
+   "ibfs": 1936,
+   "opt_ss": 1586
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 12,
+   "imp": 11,
+   "deg": 1,
+   "ibfs": 1801,
+   "opt_ss": 1586
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 13,
+   "imp": 10,
+   "deg": 3,
+   "ibfs": 2012,
+   "opt_ss": 1586
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 26,
+   "imp": 21,
+   "deg": 5,
+   "ibfs": 2157,
+   "opt_ss": 1586
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 20,
+   "imp": 13,
+   "deg": 7,
+   "ibfs": 1811,
+   "opt_ss": 1586
+  },
+  "SAM": {
+   "status": "INFEASIBLE",
+   "ibfs": 1619
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 1,
+   "imp": 1,
+   "deg": 0,
+   "ibfs": 1593,
+   "opt_ss": 1586
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 8,
+   "imp": 7,
+   "deg": 1,
+   "ibfs": 1615,
+   "opt_ss": 1586
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 6,
+   "imp": 5,
+   "deg": 1,
+   "ibfs": 1687,
+   "opt_ss": 1586
+  },
+  "opt": 1586
+ },
+ {
+  "name": "G8_S06",
+  "LCM": {
+   "status": "OK",
+   "piv": 43,
+   "imp": 39,
+   "deg": 4,
+   "ibfs": 5837,
+   "opt_ss": 4702
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 31,
+   "imp": 25,
+   "deg": 6,
+   "ibfs": 5409,
+   "opt_ss": 4702
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 36,
+   "imp": 31,
+   "deg": 5,
+   "ibfs": 5399,
+   "opt_ss": 4702
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 38,
+   "imp": 28,
+   "deg": 10,
+   "ibfs": 5497,
+   "opt_ss": 4702
+  },
+  "SSM": {
+   "status": "INFEASIBLE",
+   "ibfs": 4631
+  },
+  "SAM": {
+   "status": "INFEASIBLE",
+   "ibfs": 4271
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 12,
+   "imp": 10,
+   "deg": 2,
+   "ibfs": 4829,
+   "opt_ss": 4702
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 26,
+   "imp": 21,
+   "deg": 5,
+   "ibfs": 5012,
+   "opt_ss": 4702
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 15,
+   "imp": 13,
+   "deg": 2,
+   "ibfs": 4952,
+   "opt_ss": 4702
+  },
+  "opt": 4702
+ },
+ {
+  "name": "G9_R1",
+  "LCM": {
+   "status": "OK",
+   "piv": 32,
+   "imp": 26,
+   "deg": 6,
+   "ibfs": 13053652,
+   "opt_ss": 12928429
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 0,
+   "deg": 5,
+   "ibfs": 12928429,
+   "opt_ss": 12928429
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 14,
+   "imp": 9,
+   "deg": 5,
+   "ibfs": 12965785,
+   "opt_ss": 12928429
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 0,
+   "deg": 5,
+   "ibfs": 12928429,
+   "opt_ss": 12928429
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 0,
+   "deg": 5,
+   "ibfs": 12928429,
+   "opt_ss": 12928429
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 0,
+   "deg": 5,
+   "ibfs": 12928429,
+   "opt_ss": 12928429
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 0,
+   "deg": 5,
+   "ibfs": 12928429,
+   "opt_ss": 12928429
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 0,
+   "deg": 5,
+   "ibfs": 12928429,
+   "opt_ss": 12928429
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 5,
+   "imp": 0,
+   "deg": 5,
+   "ibfs": 12928429,
+   "opt_ss": 12928429
+  },
+  "opt": 12928429
+ },
+ {
+  "name": "G9_R2",
+  "LCM": {
+   "status": "OK",
+   "piv": 34,
+   "imp": 30,
+   "deg": 4,
+   "ibfs": 13809464,
+   "opt_ss": 13657053
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 13657053,
+   "opt_ss": 13657053
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 11,
+   "imp": 8,
+   "deg": 3,
+   "ibfs": 13700907,
+   "opt_ss": 13657053
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 13657053,
+   "opt_ss": 13657053
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 13657053,
+   "opt_ss": 13657053
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 13657053,
+   "opt_ss": 13657053
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 13657053,
+   "opt_ss": 13657053
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 13657053,
+   "opt_ss": 13657053
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 13657053,
+   "opt_ss": 13657053
+  },
+  "opt": 13657053
+ },
+ {
+  "name": "G9_R3",
+  "LCM": {
+   "status": "OK",
+   "piv": 29,
+   "imp": 25,
+   "deg": 4,
+   "ibfs": 12352965,
+   "opt_ss": 12296587
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 0,
+   "deg": 4,
+   "ibfs": 12296587,
+   "opt_ss": 12296587
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 12,
+   "imp": 8,
+   "deg": 4,
+   "ibfs": 12322885,
+   "opt_ss": 12296587
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 0,
+   "deg": 4,
+   "ibfs": 12296587,
+   "opt_ss": 12296587
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 0,
+   "deg": 4,
+   "ibfs": 12296587,
+   "opt_ss": 12296587
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 0,
+   "deg": 4,
+   "ibfs": 12296587,
+   "opt_ss": 12296587
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 0,
+   "deg": 4,
+   "ibfs": 12296587,
+   "opt_ss": 12296587
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 0,
+   "deg": 4,
+   "ibfs": 12296587,
+   "opt_ss": 12296587
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 4,
+   "imp": 0,
+   "deg": 4,
+   "ibfs": 12296587,
+   "opt_ss": 12296587
+  },
+  "opt": 12296587
+ },
+ {
+  "name": "G9_R4",
+  "LCM": {
+   "status": "OK",
+   "piv": 34,
+   "imp": 30,
+   "deg": 4,
+   "ibfs": 14274203,
+   "opt_ss": 14117586
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14117586,
+   "opt_ss": 14117586
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 15,
+   "imp": 12,
+   "deg": 3,
+   "ibfs": 14166940,
+   "opt_ss": 14117586
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14117586,
+   "opt_ss": 14117586
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14117586,
+   "opt_ss": 14117586
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14117586,
+   "opt_ss": 14117586
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14117586,
+   "opt_ss": 14117586
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14117586,
+   "opt_ss": 14117586
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14117586,
+   "opt_ss": 14117586
+  },
+  "opt": 14117586
+ },
+ {
+  "name": "G9_R5",
+  "LCM": {
+   "status": "OK",
+   "piv": 37,
+   "imp": 33,
+   "deg": 4,
+   "ibfs": 14177901,
+   "opt_ss": 14017419
+  },
+  "VAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14017419,
+   "opt_ss": 14017419
+  },
+  "TOCM-MT": {
+   "status": "OK",
+   "piv": 18,
+   "imp": 14,
+   "deg": 4,
+   "ibfs": 14074887,
+   "opt_ss": 14017419
+  },
+  "BCE": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14017419,
+   "opt_ss": 14017419
+  },
+  "SSM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14017419,
+   "opt_ss": 14017419
+  },
+  "SAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14017419,
+   "opt_ss": 14017419
+  },
+  "CSVAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14017419,
+   "opt_ss": 14017419
+  },
+  "VAM Pasangan": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14017419,
+   "opt_ss": 14017419
+  },
+  "TMA-VAM": {
+   "status": "OK",
+   "piv": 3,
+   "imp": 0,
+   "deg": 3,
+   "ibfs": 14017419,
+   "opt_ss": 14017419
+  },
+  "opt": 14017419
+ }
+]
