@@ -181,6 +181,11 @@ static double run_tmavam(const Problem *P, double X[MAXN][MAXN]) {
                 }
                 double p = L2 == 1 ? mn : sum / L2 - mn;
                 double q = fmin(s[mi], d[mj]);
+                /* aturan paper (Step 3): bila ada beberapa sel Tmin di garis, pakai yang alokasinya terbesar */
+                for (int b = 0; b < L2; b++) {
+                    int i = t ? ra[b] : k, j = t ? k : ca[b];
+                    if (fabs(T[i][j] - mn) < EPS) { double qq = fmin(s[i], d[j]); if (qq > q) q = qq; }
+                }
                 if (t) PC[k] = p; else PR[k] = p;
                 if (p > bp + EPS || (fabs(p - bp) < EPS && q > bq + EPS)) { bp = p; bq = q; bt = t; bk = k; }
             }

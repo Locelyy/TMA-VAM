@@ -5,7 +5,7 @@ import csv, sys, json, statistics, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MAIN = ['TMA-VAM', 'NWCM', 'LCM', 'VAM', 'JHM', 'TOCM-MT', 'BCE', 'SSM', 'SSM (original)', 'SAM (Modif SSM)', 'CSM', 'RBSM',
-        'FVAM', 'PowerRank', 'IHW', 'EXP-ICHW', 'RCWMCAM', 'MRM', 'AMM', 'HR-FVAM', 'THP', 'TOCM-SC']
+        'FVAM', 'PowerRank', 'IHW', 'EXP-ICHW', 'RCWMCAM', 'MRM', 'AMM', 'HR-FVAM', 'THP', 'TOCM-SC', 'CSVAM', 'VAM Pasangan']
 
 
 def summarize(ds):

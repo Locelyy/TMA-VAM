@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 run_all.py - menjalankan SEMUA program IBFS (kode asli dari folder Program IBFS) dan TMA-VAM
-pada dataset69, dataset96, dan dataset640, lalu mencatat Z dan runtime tiap metode.
+pada dataset69, dataset96, dataset640, dan kasus, lalu mencatat Z dan runtime tiap metode.
 
 Pemakaian:  python3 run_all.py [dataset69 dataset96 dataset640] [--rep N]
 Hasil   :  hasil/<dataset>_Z.csv, hasil/<dataset>_runtime_ms.csv, hasil/<dataset>_gagal.txt
@@ -36,6 +36,9 @@ METHODS = [
     ('THP',       'ibfs',            'ibfs:THP',    r'Z\s*=\s*(-?\d+)'),
     ('TOCM-SC',   'ibfs',            'ibfs:TOCMSC', r'Z\s*=\s*(-?\d+)'),
     ('TMA-VAM',   'ibfs',            'ibfs:TMAVAM', r'Z\s*=\s*(-?\d+)'),
+    # metode pembanding tambahan (dari repo kelompok lain, kodenya di src/)
+    ('CSVAM',     'csvam/csvam_run.py', 'csvam', r'Z\s*=\s*(-?\d+)'),
+    ('VAM Pasangan', 'VAMPasangan',  'vp',    r'Z\s*=\s*(-?\d+)'),
 ]
 # implementasi ulang di ibfs.c, hanya untuk cek silang dengan kode asli
 CHECK = [('ibfs VAM', 'VAM'), ('ibfs SSM', 'SSM'), ('ibfs Modif SSM', 'MSSM'), ('ibfs CSM', 'CSM'), ('ibfs RBSM', 'RBSM')]
@@ -67,6 +70,10 @@ def run_one(mode, binary, pat, file_bal, file_orig, opt, tmp):
         stdin = '; '.join(' '.join(C[i * n:(i + 1) * n]) for i in range(m)) + '\n' + ', '.join(S) + '\n' + ', '.join(D) + '\n'
     elif mode == 'arg':
         args = ['stdbuf', '-oL', exe, 'input.txt', '-q']
+    elif mode == 'vp':
+        args = [exe, '--one', 'input.txt']
+    elif mode == 'csvam':
+        args = ['python3', os.path.join(HERE, 'src', binary), 'input.txt']
     elif mode.startswith('ibfs:'):
         args = [exe, file_orig, '-z', mode.split(':')[1]]
     def lim():   # batasi keluaran (program dengan loop tak berhenti) dan memori
@@ -104,14 +111,17 @@ def main():
             for line in open(cache):
                 d = json.loads(line); done[d['name']] = d
         for k, name in enumerate(names):
-            if name in done:
-                for mn in done[name]['Z']: Z[(name, mn)] = done[name]['Z'][mn]; T[(name, mn)] = done[name]['T'][mn]
-                fail += done[name]['fail']
-                continue
+            prev = done.get(name)
+            have = set(prev['Z']) if prev else set()
+            if prev:      # hasil yang sudah ada di cache dipakai ulang; hanya metode yang belum ada yang dijalankan
+                for mn in prev['Z']: Z[(name, mn)] = prev['Z'][mn]; T[(name, mn)] = prev['T'][mn]
+                fail += prev['fail']
+            todo = [m for m in allm if m[0] not in have]
+            if not todo: continue
             nf0 = len(fail)
             fb = os.path.join(DATA, ds + '_bal', name + '.txt'); fo = os.path.join(DATA, ds, name + '.txt')
             opt = info[ds][name]['opt_lp']
-            for (mn, b, mode, pat) in allm:
+            for (mn, b, mode, pat) in todo:
                 best = None; z0 = None
                 for _ in range(rep if not mn.startswith('ibfs ') else 1):
                     z, dt, err = run_one(mode, b, pat, fb, fo, opt, tmp)
@@ -119,7 +129,7 @@ def main():
                     z0 = z; best = dt if best is None else min(best, dt)
                 Z[(name, mn)] = z0; T[(name, mn)] = best
             with open(cache, 'a') as fc:
-                fc.write(json.dumps(dict(name=name, Z={m[0]: Z[(name, m[0])] for m in allm}, T={m[0]: T[(name, m[0])] for m in allm}, fail=fail[nf0:])) + '\n')
+                fc.write(json.dumps(dict(name=name, Z={m[0]: Z[(name, m[0])] for m in allm}, T={m[0]: T[(name, m[0])] for m in allm}, fail=(prev['fail'] if prev else []) + fail[nf0:])) + '\n')
             if (k + 1) % 50 == 0: print(f'  {ds}: {k + 1}/{len(names)}', flush=True)
         shutil.rmtree(tmp)
         cols = [m[0] for m in allm]
